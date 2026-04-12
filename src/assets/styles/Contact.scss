@@ -1,0 +1,82 @@
+.contact_wrapper svg {
+  font-size: 1.4em;
+  vertical-align: middle;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 24px;
+}
+
+.contact-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-2px);
+  border-color: #5000ca;
+  background: rgba(80, 0, 202, 0.08);
+}
+
+.contact-card h2 {
+  margin: 0 0 8px;
+}
+
+.contact-card p {
+  margin: 0;
+}
+
+.language-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.language-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.95rem;
+  color: white;
+}
+
+.language-pill strong {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: white;
+}
+
+.language-pill-primary {
+  background: rgba(80, 0, 202, 0.2);
+  border: 1px solid rgba(80, 0, 202, 0.55);
+}
+
+.light-mode .language-pill {
+  color: #0d1116;
+}
+
+.light-mode .language-pill strong {
+  color: #0d1116;
+}
+
+@media screen and (max-width: 768px) {
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

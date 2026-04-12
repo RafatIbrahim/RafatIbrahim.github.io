@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Rafat Ibrahim | Web Developer"
+  },
+  "nav": {
+    "skills": "Skills",
+    "journey": "Journey",
+    "highlights": "Highlights",
+    "files": "Files",
+    "contact": "Contact",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "main": {
+    "name": "Rafat Ibrahim",
+    "role": "Software Developer",
+    "roles": [
+      "Software Developer",
+      "Full-Stack",
+      "Application Developer",
+      "Webapp Developer"
+    ]
+  },
+  "expertise": {
+    "title": "Skills",
+    "sections": [
+      {
+        "title": "Frontend Development",
+        "description": "I build and improve web interfaces with React, JavaScript, HTML, CSS, and Twig. My recent work focuses on internal tools, shop systems, and maintainable user-facing features.",
+        "chips": ["React", "JavaScript", "HTML5", "CSS3", "Twig", "TypeScript", "SASS", "SQL", "REST APIs"]
+      },
+      {
+        "title": "Workflow & Collaboration",
+        "description": "I work confidently with version control, ticket-based development, and cross-functional collaboration. Daily work with Git, Docker, and team processes has strengthened my delivery and communication skills.",
+        "chips": ["Git", "GitLab", "Bitbucket", "Docker", "VS Code", "MS Teams", "Trello", "Ticketsystems", "Team Collaboration"]
+      },
+      {
+        "title": "Backend & E-Commerce",
+        "description": "I support web applications beyond the frontend with PHP, SQL, Node.js, and e-commerce platforms such as Shopware. My work includes bug fixing, performance optimization, and feature development in production environments.",
+        "chips": ["PHP", "Node.js", "Shopware", "WordPress", "Shopify", "Performance Optimization", "Bug Fixing"]
+      }
+    ],
+    "stackLabel": "Tech stack:"
+  },
+  "timeline": {
+    "title": "Experience & Education",
+    "items": [
+      {
+        "type": "work",
+        "date": "07/2025 - Present",
+        "title": "Web Developer - Working Student",
+        "subtitle": "Intos Electronic AG, Giessen",
+        "description": "Further development of internal web tools with React, JavaScript, and PHP, plus bug fixing, performance optimization, and collaboration with design and backend teams."
+      },
+      {
+        "type": "work",
+        "date": "04/2025 - 06/2025",
+        "title": "Web Developer - Internship",
+        "subtitle": "Intos Electronic AG, Giessen",
+        "description": "Built frontend components with HTML, CSS, and JavaScript, learned React and API integrations, and contributed to ticket-based feature work and bug fixes."
+      },
+      {
+        "type": "work",
+        "date": "08/2021 - 03/2025",
+        "title": "Student Assistant / Working Student",
+        "subtitle": "Intos Electronic AG, Giessen",
+        "description": "Supported warehouse and shipping operations, worked with internal inventory systems, and strengthened reliability, organization, and teamwork in a fast-paced environment."
+      },
+      {
+        "type": "work",
+        "date": "12/2018 - 09/2020",
+        "title": "Operations Assistant",
+        "subtitle": "Pretty Nail Shop 24",
+        "description": "Managed packaging, shipping, stock control, and day-to-day logistics while building flexibility, communication, and independent working habits."
+      },
+      {
+        "type": "education",
+        "date": "10/2021 - 11/2025",
+        "title": "B.Sc. Computer Science",
+        "subtitle": "Technische Hochschule Mittelhessen, Giessen",
+        "description": "Academic focus on software engineering, web development, and practical technical problem solving."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Professional Highlights",
+    "items": [
+      {
+        "title": "Internal Web Tools",
+        "description": "Contributed to the continued development of internal web tools using React, JavaScript, and PHP in a professional company environment."
+      },
+      {
+        "title": "Frontend Components",
+        "description": "Built reusable frontend components with HTML, CSS, and JavaScript during a web development internship and expanded practical React knowledge."
+      },
+      {
+        "title": "Bug Fixing & Optimization",
+        "description": "Worked on troubleshooting, bug fixing, and performance improvements to make existing systems more stable and efficient."
+      },
+      {
+        "title": "Ticket-Based Development",
+        "description": "Contributed to feature delivery through structured ticket systems, working closely with design and backend teams to move tasks forward reliably."
+      },
+      {
+        "title": "E-Commerce Exposure",
+        "description": "Gained hands-on experience with Shopware and worked around real-world shop processes, feature requests, and technical maintenance."
+      },
+      {
+        "title": "Backend Support",
+        "description": "Supported projects with PHP, SQL, and Node.js knowledge to better understand full-stack workflows and contribute beyond the UI layer."
+      },
+      {
+        "title": "Version Control Workflow",
+        "description": "Used Git, GitLab, and Bitbucket in collaborative environments and strengthened practical knowledge of modern development workflows."
+      },
+      {
+        "title": "Education in Computer Science",
+        "description": "Completed a Bachelor of Science in Computer Science at Technische Hochschule Mittelhessen with a strong interest in practical software development."
+      },
+      {
+        "title": "Languages & Communication",
+        "description": "Work comfortably in Arabic, German, and English and bring additional language knowledge in Greek, Indonesian, and Polish."
+      },
+      {
+        "title": "Open to Opportunities",
+        "description": "I am building this portfolio to showcase my development background and welcome conversations about web development, frontend engineering, and e-commerce projects."
+      }
+    ]
+  },
+  "files": {
+    "title": "Files",
+    "intro": "Download or open the documents below for a quick view of my background and qualifications.",
+    "items": [
+      {
+        "title": "CV",
+        "description": "A complete overview of my profile, skills, education, and professional background.",
+        "slug": "rafat-khalid-ahmed-ibrahim-cv"
+      },
+      {
+        "title": "Working Experience",
+        "description": "A focused summary of my responsibilities, tools, and development experience in professional environments.",
+        "slug": "working-experience"
+      },
+      {
+        "title": "Praktikum",
+        "description": "A short document covering my internship period, frontend work, React onboarding, and API-related learning.",
+        "slug": "praktikum"
+      },
+      {
+        "title": "Bachelor Degree",
+        "description": "A brief summary of my Bachelor of Science in Computer Science and academic background.",
+        "slug": "bachelor-degree"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "intro": "I am based in Giessen, Germany and open to web development, frontend, and e-commerce opportunities.",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "languages": "Languages",
+    "locationValue": "Frankfurter Strasse 136, 35392 Giessen",
+    "languagePriority": ["English", "German", "Arabic"],
+    "languageItems": [
+      { "name": "Arabic", "level": "Native" },
+      { "name": "German", "level": "Fluent" },
+      { "name": "English", "level": "Fluent" },
+      { "name": "Greek", "level": "Good knowledge" },
+      { "name": "Indonesian", "level": "Basic knowledge" },
+      { "name": "Polish", "level": "Basic knowledge" }
+    ]
+  },
+  "footer": {
+    "text": "Portfolio of Rafat Ibrahim, web developer based in Giessen, Germany."
+  }
+}

@@ -1,0 +1,71 @@
+.vertical-timeline span {
+    color: white;
+    font-family: inherit;
+}
+
+.vertical-timeline p {
+    color: rgb(39, 40, 34);
+}
+
+.vertical-timeline-element p {
+    color: rgb(39, 40, 34);
+}
+
+.vertical-timeline-element h3 {
+    color: rgb(39, 40, 34);
+}
+
+.vertical-timeline-element h4 {
+    color: rgb(39, 40, 34);
+}
+
+.vertical-timeline-element span {
+    color: rgb(39, 40, 34);
+}
+
+.vertical-timeline-element .vertical-timeline-element-date {
+    color: white;
+    font-family: inherit;
+}
+
+.svg-inline--fa {
+    color: white;
+}
+
+.timeline-rtl-layout {
+    direction: ltr;
+}
+
+.timeline-rtl-layout .vertical-timeline-element-content {
+    direction: rtl;
+    text-align: right;
+}
+
+.timeline-rtl-layout .vertical-timeline-element-content-arrow {
+    border-right: none !important;
+    border-left: 7px solid white !important;
+}
+
+.timeline-rtl-layout .vertical-timeline-element-date {
+    direction: rtl;
+    text-align: left;
+    font-family: inherit;
+}
+
+@media screen and (min-width: 1171px) {
+    .timeline-rtl-layout .vertical-timeline-element:nth-child(even):not(.vertical-timeline-element--left) .vertical-timeline-element-content-arrow,
+    .timeline-rtl-layout .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content-arrow {
+        border-left: none !important;
+        border-right: 7px solid white !important;
+    }
+}
+
+@media screen and (max-width: 1170px) {
+    .vertical-timeline-element .vertical-timeline-element-date {
+        color: rgb(39, 40, 34);
+    }
+
+    .timeline-rtl-layout .vertical-timeline-element-date {
+        text-align: right;
+    }
+}

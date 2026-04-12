@@ -1,0 +1,375 @@
+.dark-mode .about-section {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.about-section {
+    display: flex;
+    gap: 30px;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 0px 15%;
+    min-height: 700px;
+    background-image: url("../images/bg-dark.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.hero-eyes-fixed-layer {
+    position: fixed;
+    left: 16px;
+    top: 80px;
+    z-index: 24;
+    pointer-events: none;
+    transform-origin: top left;
+    transition: transform 0.18s ease-out;
+}
+
+.about-section .content {
+    text-align: left;
+    z-index: 2;
+
+    .social_icons {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        color: white;
+
+        svg {
+            font-size: 1.8em;
+        }
+    }
+
+    .mobile_social_icons {
+        display: none;
+    }
+
+    p {
+        font-size: 1.5em;
+        margin-block-start: 0px;
+        margin-block-end: 0px;
+    }
+
+    h1 {
+        font-size: 5em;
+        margin-block-start: 0px;
+        margin-block-end: 0px;
+    }
+}
+
+.role-typewriter {
+    margin-top: 18px;
+    width: min(100%, 640px);
+
+    svg {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+}
+
+.role-typewriter-rtl-shell {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 2px;
+    min-height: 92px;
+    padding: 18px 20px 16px;
+    border: 2px solid rgba(255, 255, 255, 0.16);
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+    direction: rtl;
+}
+
+.role-typewriter-rtl-text {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: right;
+    padding-bottom: 2px;
+}
+
+.role-typewriter-rtl-caret {
+    flex: 0 0 auto;
+    color: #8f79ff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.1;
+    animation: caretBlink 1s steps(1) infinite;
+}
+
+.role-typewriter-measure {
+    position: absolute;
+    visibility: hidden;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.typewriter-shell {
+    fill: rgba(255, 255, 255, 0.05);
+    stroke: rgba(255, 255, 255, 0.16);
+    stroke-width: 2;
+}
+
+.typewriter-text {
+    fill: url(#roleGradient);
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.typewriter-caret-text {
+    fill: #8f79ff;
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 34px;
+    font-weight: 700;
+    animation: caretBlink 1s steps(1) infinite;
+}
+
+.rtl-mode .typewriter-text,
+.rtl-mode .typewriter-caret-text {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.rtl-mode .typewriter-text {
+    font-size: 28px;
+    letter-spacing: 0;
+}
+
+.light-mode .typewriter-shell {
+    fill: rgba(0, 0, 0, 0.04);
+    stroke: rgba(0, 0, 0, 0.16);
+}
+
+.light-mode .typewriter-text,
+.light-mode .typewriter-caret-text {
+    fill: #0d1116;
+}
+
+.light-mode .role-typewriter-rtl-shell {
+    border-color: rgba(0, 0, 0, 0.14);
+    background: rgba(0, 0, 0, 0.03);
+}
+
+.light-mode .role-typewriter-rtl-text {
+    color: #0d1116;
+}
+
+.light-mode .about-section .content .social_icons,
+.light-mode .about-section .content .mobile_social_icons {
+    color: #0d1116;
+}
+
+@keyframes caretBlink {
+    0%, 49% {
+        opacity: 1;
+    }
+
+    50%, 100% {
+        opacity: 0;
+    }
+}
+
+.hero-eyes-shell {
+    width: 108px;
+    height: 108px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06) 58%, rgba(255, 255, 255, 0.01) 100%);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+    backdrop-filter: blur(8px);
+}
+
+.hero-eyes-floating {
+    position: relative;
+}
+
+.hero-eyes {
+    width: 88px;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto;
+}
+
+.hero-eyes svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.light-mode .hero-eyes-shell {
+    background: radial-gradient(circle at 30% 30%, rgba(30, 30, 40, 0.88), rgba(20, 20, 28, 0.68) 58%, rgba(10, 10, 14, 0.24) 100%);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.2);
+}
+
+.rtl-mode .about-section {
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+}
+
+.rtl-mode .about-section .content {
+    text-align: right;
+}
+
+.rtl-mode .role-typewriter {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.rtl-mode .about-section .content .social_icons,
+.rtl-mode .about-section .content .mobile_social_icons {
+    justify-content: flex-end;
+}
+
+.about p {
+    text-align: center;
+    padding-top: 30%;
+    padding-bottom: 30%;
+}
+
+@media screen {
+    @media (max-width: 567px) {
+        .nav-left{
+            padding-top: 20px;
+            float:left;
+        }
+
+        .nav-left img {
+            height: 35px
+        }
+
+        .nav-right {
+            float:right;
+        }
+
+        .nav-right li {
+            padding: 10px 15px;
+            list-style:none;
+            font-size:13px;
+            color:white;
+            width: 10%;
+        }
+
+        .nav-right ul {
+            list-style-type: none;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        body {
+            width: 100%;
+        }
+
+        .about {
+            padding-left: 5%;
+            padding-right: 5%;
+            font-size: 12px;
+        }
+    }
+
+    @media (max-width:768px) {
+        .about-section h1 {
+            font-size: 4em !important;
+            text-align: left;
+        }
+
+        .about-section p {
+            text-align: left;
+        }
+
+        .typewriter-text {
+            font-size: 24px;
+        }
+
+        .typewriter-caret-text {
+            font-size: 28px;
+        }
+
+        .rtl-mode .typewriter-text {
+            font-size: 23px;
+        }
+
+        .role-typewriter-rtl-text {
+            font-size: 23px;
+            line-height: 1.4;
+        }
+
+        .role-typewriter-rtl-caret {
+            font-size: 28px;
+        }
+
+        .container {
+            display: initial;
+        }
+
+        .social_icons {
+            display: none !important;
+        }
+
+        .mobile_social_icons {
+            padding-top: 10px;
+            display: flex !important;
+            flex-direction: row;
+            gap: 10px;
+            color: white;
+    
+            svg {
+                font-size: 1.8em;
+            }
+        }
+
+        .about-section {
+            padding-top: 150px;
+            display: block;
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+
+        .about-section .content {
+            width: 90%;
+            padding-left: 5%;
+            padding-right: 5%;
+            padding-bottom: 5%;
+        }
+
+        .hero-eyes-fixed-layer {
+            top: 88px;
+            left: 10px;
+        }
+
+        .hero-eyes-shell {
+            width: 92px;
+            height: 92px;
+        }
+
+        .hero-eyes {
+            width: 74px;
+            height: 74px;
+        }
+
+        .rtl-mode .about-section h1,
+        .rtl-mode .about-section p {
+            text-align: right;
+        }
+
+        .rtl-mode .role-typewriter {
+            margin-right: 0;
+            margin-left: 0;
+        }
+
+    }
+}

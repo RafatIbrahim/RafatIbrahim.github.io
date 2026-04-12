@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Rafat Ibrahim | Webentwickler"
+  },
+  "nav": {
+    "skills": "Kenntnisse",
+    "journey": "Werdegang",
+    "highlights": "Highlights",
+    "files": "Dateien",
+    "contact": "Kontakt",
+    "menu": "Menü",
+    "language": "Sprache"
+  },
+  "main": {
+    "name": "Rafat Ibrahim",
+    "role": "Webentwickler",
+    "roles": [
+      "Softwareentwickler",
+      "Fullstack",
+      "Anwendungsentwickler",
+      "Webapp-Entwickler"
+    ]
+  },
+  "expertise": {
+    "title": "Kenntnisse",
+    "sections": [
+      {
+        "title": "Frontend-Entwicklung",
+        "description": "Ich entwickle und verbessere Weboberflächen mit React, JavaScript, HTML, CSS und Twig. Meine aktuelle Arbeit konzentriert sich auf interne Tools, Shopsysteme und wartbare Benutzeroberflächen.",
+        "chips": ["React", "JavaScript", "HTML5", "CSS3", "Twig", "TypeScript", "SASS", "SQL", "REST APIs"]
+      },
+      {
+        "title": "Workflow & Zusammenarbeit",
+        "description": "Ich arbeite sicher mit Versionsverwaltung, ticketbasierten Prozessen und teamübergreifender Zusammenarbeit. Die tägliche Arbeit mit Git, Docker und Teamabläufen hat meine Umsetzung und Kommunikation gestärkt.",
+        "chips": ["Git", "GitLab", "Bitbucket", "Docker", "VS Code", "MS Teams", "Trello", "Ticketsysteme", "Teamarbeit"]
+      },
+      {
+        "title": "Backend & E-Commerce",
+        "description": "Ich unterstütze Webanwendungen auch über das Frontend hinaus mit PHP, SQL, Node.js und E-Commerce-Plattformen wie Shopware. Dazu gehören Bugfixing, Performance-Optimierung und Feature-Entwicklung in produktiven Umgebungen.",
+        "chips": ["PHP", "Node.js", "Shopware", "WordPress", "Shopify", "Performance-Optimierung", "Bugfixing"]
+      }
+    ],
+    "stackLabel": "Tech-Stack:"
+  },
+  "timeline": {
+    "title": "Erfahrung & Ausbildung",
+    "items": [
+      {
+        "type": "work",
+        "date": "07/2025 - Heute",
+        "title": "Webentwickler - Werkstudent",
+        "subtitle": "Intos Electronic AG, Gießen",
+        "description": "Weiterentwicklung interner Web-Tools mit React, JavaScript und PHP sowie Bugfixing, Performance-Optimierung und Zusammenarbeit mit Design- und Backend-Teams."
+      },
+      {
+        "type": "work",
+        "date": "04/2025 - 06/2025",
+        "title": "Webentwickler - Praktikum",
+        "subtitle": "Intos Electronic AG, Gießen",
+        "description": "Frontend-Komponenten mit HTML, CSS und JavaScript umgesetzt, React und API-Anbindungen kennengelernt und bei Feature-Umsetzung sowie Bugfixes im Ticketsystem mitgearbeitet."
+      },
+      {
+        "type": "work",
+        "date": "08/2021 - 03/2025",
+        "title": "Hilfskraft / Werkstudent",
+        "subtitle": "Intos Electronic AG, Gießen",
+        "description": "Lager- und Versandprozesse unterstützt, mit internen Systemen gearbeitet und Zuverlässigkeit, Organisation sowie Teamarbeit in einem schnellen Umfeld gestärkt."
+      },
+      {
+        "type": "work",
+        "date": "12/2018 - 09/2020",
+        "title": "Hilfskraft",
+        "subtitle": "Pretty Nail Shop 24",
+        "description": "Verpackung, Versand, Bestandskontrolle und tägliche Logistikprozesse übernommen und dabei Flexibilität, Kommunikation und selbstständiges Arbeiten ausgebaut."
+      },
+      {
+        "type": "education",
+        "date": "10/2021 - 11/2025",
+        "title": "B.Sc. Informatik",
+        "subtitle": "Technische Hochschule Mittelhessen, Gießen",
+        "description": "Fokus auf Softwareentwicklung, Webentwicklung und praxisnahe technische Problemlösung."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Berufliche Highlights",
+    "items": [
+      {
+        "title": "Interne Web-Tools",
+        "description": "An der Weiterentwicklung interner Web-Tools mit React, JavaScript und PHP in einem professionellen Unternehmensumfeld mitgewirkt."
+      },
+      {
+        "title": "Frontend-Komponenten",
+        "description": "Wiederverwendbare Frontend-Komponenten mit HTML, CSS und JavaScript im Praktikum umgesetzt und praktische React-Kenntnisse erweitert."
+      },
+      {
+        "title": "Bugfixing & Optimierung",
+        "description": "An Fehlersuche, Bugfixing und Performance-Verbesserungen gearbeitet, um bestehende Systeme stabiler und effizienter zu machen."
+      },
+      {
+        "title": "Ticketbasierte Entwicklung",
+        "description": "Features in strukturierten Ticketprozessen mit Design- und Backend-Teams zuverlässig vorangebracht."
+      },
+      {
+        "title": "E-Commerce-Erfahrung",
+        "description": "Praxisnahe Erfahrung mit Shopware sowie mit realen Shop-Prozessen, Feature-Anfragen und technischer Wartung gesammelt."
+      },
+      {
+        "title": "Backend-Unterstützung",
+        "description": "Mit Kenntnissen in PHP, SQL und Node.js Projekte unterstützt und dadurch Full-Stack-Abläufe besser verstanden."
+      },
+      {
+        "title": "Versionsverwaltung",
+        "description": "Git, GitLab und Bitbucket in kollaborativen Umgebungen genutzt und moderne Entwicklungsabläufe praktisch vertieft."
+      },
+      {
+        "title": "Informatikstudium",
+        "description": "Bachelor of Science in Informatik an der Technischen Hochschule Mittelhessen abgeschlossen und dabei ein starkes Interesse an praxisnaher Softwareentwicklung entwickelt."
+      },
+      {
+        "title": "Sprachen & Kommunikation",
+        "description": "Sicher in Arabisch, Deutsch und Englisch sowie zusätzliche Kenntnisse in Griechisch, Indonesisch und Polnisch."
+      },
+      {
+        "title": "Offen für Möglichkeiten",
+        "description": "Dieses Portfolio zeigt meinen Werdegang und ich freue mich über Gespräche zu Webentwicklung, Frontend Engineering und E-Commerce-Projekten."
+      }
+    ]
+  },
+  "files": {
+    "title": "Dateien",
+    "intro": "Öffne oder lade die folgenden Dokumente herunter, um einen schnellen Überblick über meinen Hintergrund und meine Qualifikationen zu erhalten.",
+    "items": [
+      {
+        "title": "Lebenslauf",
+        "description": "Ein vollständiger Überblick über mein Profil, meine Kenntnisse, meine Ausbildung und meine Berufserfahrung.",
+        "slug": "rafat-khalid-ahmed-ibrahim-cv"
+      },
+      {
+        "title": "Berufserfahrung",
+        "description": "Eine fokussierte Zusammenfassung meiner Aufgaben, Tools und Entwicklungserfahrung im professionellen Umfeld.",
+        "slug": "working-experience"
+      },
+      {
+        "title": "Praktikum",
+        "description": "Ein kurzes Dokument zu meiner Praktikumszeit, Frontend-Arbeit, React-Einarbeitung und API-bezogenem Lernen.",
+        "slug": "praktikum"
+      },
+      {
+        "title": "Bachelorabschluss",
+        "description": "Eine kurze Zusammenfassung meines Bachelor of Science in Informatik und meines akademischen Hintergrunds.",
+        "slug": "bachelor-degree"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Ich lebe in Gießen, Deutschland und bin offen für Möglichkeiten in Webentwicklung, Frontend und E-Commerce.",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "location": "Ort",
+    "languages": "Sprachen",
+    "locationValue": "Frankfurter Straße 136, 35392 Gießen",
+    "languagePriority": ["Deutsch", "Englisch", "Arabisch"],
+    "languageItems": [
+      { "name": "Arabisch", "level": "Muttersprache" },
+      { "name": "Deutsch", "level": "Fließend" },
+      { "name": "Englisch", "level": "Fließend" },
+      { "name": "Griechisch", "level": "Gute Kenntnisse" },
+      { "name": "Indonesisch", "level": "Grundkenntnisse" },
+      { "name": "Polnisch", "level": "Grundkenntnisse" }
+    ]
+  },
+  "footer": {
+    "text": "Portfolio von Rafat Ibrahim, Webentwickler aus Gießen, Deutschland."
+  }
+}

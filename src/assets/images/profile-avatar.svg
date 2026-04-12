@@ -1,0 +1,37 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="52" y1="40" x2="270" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A2F3A"/>
+      <stop offset="1" stop-color="#11151B"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="104" y1="190" x2="233" y2="294" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D5EF9"/>
+      <stop offset="1" stop-color="#302074"/>
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="160" cy="160" r="150"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="160" cy="160" r="150" fill="url(#bg)"/>
+  <g clip-path="url(#circleClip)">
+    <ellipse cx="161" cy="336" rx="116" ry="114" fill="url(#shirt)"/>
+    <path d="M111 214C122 194 139 182 160 182C181 182 198 194 209 214L223 292H97L111 214Z" fill="#F3D0B7"/>
+    <path d="M94 295C102 236 126 212 160 212C194 212 218 236 226 295H94Z" fill="url(#shirt)"/>
+    <path d="M134 188H186V225C178 233 169 237 160 237C151 237 142 233 134 225V188Z" fill="#E8B99A"/>
+    <ellipse cx="160" cy="142" rx="64" ry="72" fill="#F2C7AA"/>
+    <path d="M102 137C102 88 128 58 161 58C196 58 222 83 222 135C207 128 194 117 186 103C170 120 146 134 102 137Z" fill="#171A20"/>
+    <path d="M103 144C107 109 128 84 162 84C194 84 216 106 218 143C220 122 219 97 205 78C191 59 171 50 147 54C117 59 97 86 101 127L103 144Z" fill="#171A20"/>
+    <ellipse cx="132" cy="146" rx="8" ry="12" fill="#F2C7AA"/>
+    <ellipse cx="188" cy="146" rx="8" ry="12" fill="#F2C7AA"/>
+    <ellipse cx="138" cy="148" rx="5" ry="6" fill="#1B1B1B"/>
+    <ellipse cx="182" cy="148" rx="5" ry="6" fill="#1B1B1B"/>
+    <path d="M126 131C132 126 139 125 146 128" stroke="#1B1B1B" stroke-width="5" stroke-linecap="round"/>
+    <path d="M174 128C181 125 188 126 194 131" stroke="#1B1B1B" stroke-width="5" stroke-linecap="round"/>
+    <path d="M158 149L152 172C155 174 159 175 164 174" stroke="#D69A78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M140 186C153 194 167 194 180 186" stroke="#A95A56" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M129 109C142 100 161 99 177 104" stroke="#171A20" stroke-width="7" stroke-linecap="round"/>
+    <path d="M117 103C124 86 140 74 162 72C187 71 205 84 212 104C202 91 184 84 165 84C145 84 128 90 117 103Z" fill="#171A20"/>
+    <circle cx="160" cy="160" r="147" stroke="rgba(255,255,255,0.18)" stroke-width="6"/>
+  </g>
+</svg>
