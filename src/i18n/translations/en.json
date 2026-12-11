@@ -45,38 +45,23 @@
     "title": "Experience",
     "items": [
       {
-        "date": "Current · Full-time",
-        "title": "Full-Stack Software Developer",
+        "date": "07/2025 – Present",
+        "title": "Full-Stack & E-Commerce Developer",
         "type": "work",
-        "subtitle": ""
+        "subtitle": "INTOS ELECTRONIC AG, Gießen"
       },
       {
         "type": "work",
-        "date": "Started July 2025",
-        "title": "Web Developer - Working Student",
-        "subtitle": "Intos Electronic AG, Giessen",
-        "description": "Developed features and fixed issues in internal web tools using React, JavaScript and PHP."
-      },
-      {
-        "type": "work",
-        "date": "04/2025 - 06/2025",
-        "title": "Web Developer - Internship",
-        "subtitle": "Intos Electronic AG, Giessen",
-        "description": "Built frontend components and contributed to API integration and bug fixes."
-      },
-      {
-        "type": "work",
-        "date": "08/2021 - 03/2025",
-        "title": "Student Assistant / Working Student",
-        "subtitle": "Intos Electronic AG, Giessen",
-        "description": "Supported shipping, warehouse operations and inventory processes."
-      },
-      {
-        "type": "work",
-        "date": "12/2018 - 09/2020",
-        "title": "Operations Assistant",
-        "subtitle": "Pretty Nail Shop 24",
-        "description": "Handled packaging, shipping and stock control."
+        "date": "04/2025 – 06/2025",
+        "title": "Web Development Internship",
+        "subtitle": "INTOS ELECTRONIC AG, Gießen",
+        "responsibilities": [
+          "Got up to speed with React and existing full-stack applications.",
+          "Contributed to the development of ICC, a customer-facing platform for delivering product data and information.",
+          "Developed and improved frontend components with HTML, CSS, and JavaScript and connected them to existing APIs.",
+          "Contributed to feature development and bug fixes tracked in the ticketing system.",
+          "Contributed to Shopware work and learned the platform structure and development workflows."
+        ]
       },
       {
         "type": "education",
@@ -90,11 +75,12 @@
     "education": "Education",
     "stack": "Shopware 6, PHP, Symfony, Twig",
     "responsibilities": [
-      "Develop custom Shopware 6 plugins using PHP, Symfony and Twig.",
-      "Upgrade Shopware from 6.6 to 6.7 and address plugin compatibility.",
-      "Implement e-commerce integrations and data synchronization.",
-      "Develop and maintain internal applications.",
-      "Debug and maintain production software and optimize performance."
+      "Develop custom Shopware 6 plugins and extend existing e-commerce functionality.",
+      "Implement system integrations, data migrations, and Shopware version upgrades.",
+      "Develop new features, investigate bugs, and optimize email workflows that support business operations.",
+      "Refactor, test, and continuously improve existing software.",
+      "Take ownership of the ICC system and serve as its technical point of contact.",
+      "Independently design and develop an internal application to validate and review product master data and safeguard its integrity."
     ]
   },
   "projects": {

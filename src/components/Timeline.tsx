@@ -7,6 +7,7 @@ type TimelineItem = {
   title: string;
   subtitle: string;
   description?: string;
+  responsibilities?: string[];
 };
 
 function Timeline() {
@@ -22,7 +23,12 @@ function Timeline() {
       <div>
         <h4>{item.title}</h4>
         <p className="timeline-employer">{item.subtitle}</p>
-        <p>{item.description}</p>
+        {item.description && <p>{item.description}</p>}
+        {item.responsibilities && (
+          <ul className="timeline-responsibilities">
+            {item.responsibilities.map((responsibility) => <li key={responsibility}>{responsibility}</li>)}
+          </ul>
+        )}
       </div>
     </li>
   );

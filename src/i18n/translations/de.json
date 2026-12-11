@@ -45,38 +45,23 @@
     "title": "Berufserfahrung",
     "items": [
       {
-        "date": "Aktuell · Vollzeit",
-        "title": "Full-Stack-Softwareentwickler",
+        "date": "07/2025 – Heute",
+        "title": "Fullstack & E-Commerce Entwickler",
         "type": "work",
-        "subtitle": ""
+        "subtitle": "INTOS ELECTRONIC AG, Gießen"
       },
       {
         "type": "work",
-        "date": "Beginn Juli 2025",
-        "title": "Webentwickler - Werkstudent",
-        "subtitle": "Intos Electronic AG, Gießen",
-        "description": "Erweiterte interne Web-Tools mit React, JavaScript und PHP um Funktionen und behob Fehler."
-      },
-      {
-        "type": "work",
-        "date": "04/2025 - 06/2025",
-        "title": "Webentwickler - Praktikum",
-        "subtitle": "Intos Electronic AG, Gießen",
-        "description": "Entwickelte Frontend-Komponenten und unterstützte API-Integrationen und Fehlerbehebungen."
-      },
-      {
-        "type": "work",
-        "date": "08/2021 - 03/2025",
-        "title": "Hilfskraft / Werkstudent",
-        "subtitle": "Intos Electronic AG, Gießen",
-        "description": "Unterstützte Versand, Lagerabläufe und Bestandsverwaltung."
-      },
-      {
-        "type": "work",
-        "date": "12/2018 - 09/2020",
-        "title": "Hilfskraft",
-        "subtitle": "Pretty Nail Shop 24",
-        "description": "Übernahm Verpackung, Versand und Bestandskontrolle."
+        "date": "04/2025 – 06/2025",
+        "title": "Praktikum – Webentwicklung",
+        "subtitle": "INTOS ELECTRONIC AG, Gießen",
+        "responsibilities": [
+          "Einarbeitung in React und bestehende Fullstack-Anwendungen.",
+          "Mitarbeit an der Weiterentwicklung des ICC-Systems, einer kundenorientierten Plattform zur Bereitstellung von Produktdaten und Informationen.",
+          "Entwicklung und Optimierung von Frontend-Komponenten mit HTML, CSS und JavaScript sowie Anbindung bestehender Schnittstellen.",
+          "Mitarbeit an Feature-Implementierungen und Fehlerbehebungen im Ticketsystem.",
+          "Mitarbeit im Shopware-Umfeld und Einarbeitung in die Systemstruktur und Entwicklungsprozesse."
+        ]
       },
       {
         "type": "education",
@@ -90,11 +75,12 @@
     "education": "Ausbildung",
     "stack": "Shopware 6, PHP, Symfony, Twig",
     "responsibilities": [
-      "Entwicklung individueller Shopware-6-Plugins mit PHP, Symfony und Twig.",
-      "Upgrades von Shopware 6.6 auf 6.7 und Anpassung der Plugins an die neue Version.",
-      "Umsetzung von E-Commerce-Integrationen und Datensynchronisation.",
-      "Entwicklung und Wartung interner Anwendungen.",
-      "Fehleranalyse und Wartung im Produktivbetrieb sowie Performance-Optimierung."
+      "Entwicklung individueller Shopware-6-Plugins und Erweiterung bestehender E-Commerce-Funktionalitäten.",
+      "Umsetzung von Systemintegrationen, Datenmigrationen und Shopware-Versionsupgrades.",
+      "Entwicklung neuer Features, Fehleranalyse und Optimierung geschäftsrelevanter E-Mail-Prozesse.",
+      "Refactoring, Testing und kontinuierliche Verbesserung bestehender Softwarelösungen.",
+      "Übernahme der Projektverantwortung für das ICC-System sowie Tätigkeit als technischer Ansprechpartner.",
+      "Eigenständige Konzeption und Entwicklung einer internen Anwendung zur Validierung, Überprüfung und Sicherstellung der Integrität von Artikelstammdaten."
     ]
   },
   "projects": {
