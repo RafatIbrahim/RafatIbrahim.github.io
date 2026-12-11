@@ -1,177 +1,200 @@
 {
   "meta": {
-    "title": "Rafat Ibrahim | Webentwickler"
+    "title": "Rafat Ibrahim | Shopware 6 Entwickler für E-Commerce",
+    "description": "Full-Stack-Entwickler für Shopware 6 und E-Commerce. Erfahrung mit Plugin-Entwicklung, Schnittstellen und Shopware-Upgrades. Offen für einen Minijob."
   },
   "nav": {
-    "skills": "Kenntnisse",
-    "journey": "Werdegang",
-    "highlights": "Highlights",
-    "files": "Dateien",
+    "experience": "Berufserfahrung",
+    "projects": "Projekte",
+    "expertise": "Fachgebiete",
     "contact": "Kontakt",
     "menu": "Menü",
-    "language": "Sprache"
+    "language": "Sprache",
+    "lightMode": "Hellen Modus aktivieren",
+    "darkMode": "Dunklen Modus aktivieren",
+    "closeMenu": "Menü schließen",
+    "navigation": "Hauptnavigation",
+    "skipToContent": "Zum Hauptinhalt"
   },
   "main": {
     "name": "Rafat Ibrahim",
-    "role": "Webentwickler",
-    "roles": [
-      "Softwareentwickler",
-      "Fullstack",
-      "Anwendungsentwickler",
-      "Webapp-Entwickler"
-    ]
+    "role": "Full-Stack-Softwareentwickler",
+    "specialization": "Shopware 6 & E-Commerce",
+    "degree": "B.Sc. Informatik",
+    "availability": "Ich arbeite in Vollzeit als Softwareentwickler und bin offen für einen zusätzlichen Minijob in Deutschland.",
+    "viewProjects": "Projekte ansehen"
   },
   "expertise": {
-    "title": "Kenntnisse",
-    "sections": [
-      {
+    "title": "Fachgebiete",
+    "areas": {
+      "shopware": {
+        "title": "Shopware & E-Commerce",
+        "description": "Ich entwickle Shopware-6-Plugins mit Symfony und Twig, binde E-Commerce-Systeme an, betreue und aktualisiere bestehende Installationen und untersuche Performance-Probleme."
+      },
+      "backend": {
+        "title": "Backend & Architektur",
+        "description": "Ich entwickle REST-APIs mit PHP und Node.js und entwerfe relationale Datenbanken mit SQL und Prisma."
+      },
+      "frontend": {
         "title": "Frontend-Entwicklung",
-        "description": "Ich entwickle und verbessere Weboberflächen mit React, JavaScript, HTML, CSS und Twig. Meine aktuelle Arbeit konzentriert sich auf interne Tools, Shopsysteme und wartbare Benutzeroberflächen.",
-        "chips": ["React", "JavaScript", "HTML5", "CSS3", "Twig", "TypeScript", "SASS", "SQL", "REST APIs"]
-      },
-      {
-        "title": "Workflow & Zusammenarbeit",
-        "description": "Ich arbeite sicher mit Versionsverwaltung, ticketbasierten Prozessen und teamübergreifender Zusammenarbeit. Die tägliche Arbeit mit Git, Docker und Teamabläufen hat meine Umsetzung und Kommunikation gestärkt.",
-        "chips": ["Git", "GitLab", "Bitbucket", "Docker", "VS Code", "MS Teams", "Trello", "Ticketsysteme", "Teamarbeit"]
-      },
-      {
-        "title": "Backend & E-Commerce",
-        "description": "Ich unterstütze Webanwendungen auch über das Frontend hinaus mit PHP, SQL, Node.js und E-Commerce-Plattformen wie Shopware. Dazu gehören Bugfixing, Performance-Optimierung und Feature-Entwicklung in produktiven Umgebungen.",
-        "chips": ["PHP", "Node.js", "Shopware", "WordPress", "Shopify", "Performance-Optimierung", "Bugfixing"]
+        "description": "Ich entwickle responsive Benutzeroberflächen mit React, TypeScript und JavaScript."
       }
-    ],
-    "stackLabel": "Tech-Stack:"
+    }
   },
   "timeline": {
-    "title": "Erfahrung & Ausbildung",
+    "title": "Berufserfahrung",
     "items": [
       {
+        "date": "Aktuell · Vollzeit",
+        "title": "Full-Stack-Softwareentwickler",
         "type": "work",
-        "date": "07/2025 - Heute",
+        "subtitle": ""
+      },
+      {
+        "type": "work",
+        "date": "Beginn Juli 2025",
         "title": "Webentwickler - Werkstudent",
         "subtitle": "Intos Electronic AG, Gießen",
-        "description": "Weiterentwicklung interner Web-Tools mit React, JavaScript und PHP sowie Bugfixing, Performance-Optimierung und Zusammenarbeit mit Design- und Backend-Teams."
+        "description": "Erweiterte interne Web-Tools mit React, JavaScript und PHP um Funktionen und behob Fehler."
       },
       {
         "type": "work",
         "date": "04/2025 - 06/2025",
         "title": "Webentwickler - Praktikum",
         "subtitle": "Intos Electronic AG, Gießen",
-        "description": "Frontend-Komponenten mit HTML, CSS und JavaScript umgesetzt, React und API-Anbindungen kennengelernt und bei Feature-Umsetzung sowie Bugfixes im Ticketsystem mitgearbeitet."
+        "description": "Entwickelte Frontend-Komponenten und unterstützte API-Integrationen und Fehlerbehebungen."
       },
       {
         "type": "work",
         "date": "08/2021 - 03/2025",
         "title": "Hilfskraft / Werkstudent",
         "subtitle": "Intos Electronic AG, Gießen",
-        "description": "Lager- und Versandprozesse unterstützt, mit internen Systemen gearbeitet und Zuverlässigkeit, Organisation sowie Teamarbeit in einem schnellen Umfeld gestärkt."
+        "description": "Unterstützte Versand, Lagerabläufe und Bestandsverwaltung."
       },
       {
         "type": "work",
         "date": "12/2018 - 09/2020",
         "title": "Hilfskraft",
         "subtitle": "Pretty Nail Shop 24",
-        "description": "Verpackung, Versand, Bestandskontrolle und tägliche Logistikprozesse übernommen und dabei Flexibilität, Kommunikation und selbstständiges Arbeiten ausgebaut."
+        "description": "Übernahm Verpackung, Versand und Bestandskontrolle."
       },
       {
         "type": "education",
         "date": "10/2021 - 11/2025",
         "title": "B.Sc. Informatik",
         "subtitle": "Technische Hochschule Mittelhessen, Gießen",
-        "description": "Fokus auf Softwareentwicklung, Webentwicklung und praxisnahe technische Problemlösung."
+        "description": "Abschluss als Bachelor of Science in Informatik."
       }
+    ],
+    "previous": "Frühere Positionen",
+    "education": "Ausbildung",
+    "stack": "Shopware 6, PHP, Symfony, Twig",
+    "responsibilities": [
+      "Entwicklung individueller Shopware-6-Plugins mit PHP, Symfony und Twig.",
+      "Upgrades von Shopware 6.6 auf 6.7 und Anpassung der Plugins an die neue Version.",
+      "Umsetzung von E-Commerce-Integrationen und Datensynchronisation.",
+      "Entwicklung und Wartung interner Anwendungen.",
+      "Fehleranalyse und Wartung im Produktivbetrieb sowie Performance-Optimierung."
     ]
   },
   "projects": {
-    "title": "Berufliche Highlights",
-    "items": [
-      {
-        "title": "Interne Web-Tools",
-        "description": "An der Weiterentwicklung interner Web-Tools mit React, JavaScript und PHP in einem professionellen Unternehmensumfeld mitgewirkt."
+    "title": "Projekte",
+    "fields": {
+      "problem": "Geschäftliche Ausgangslage",
+      "solution": "Lösung",
+      "contribution": "Mein Beitrag",
+      "stack": "Technologien",
+      "functionality": "Funktionsumfang",
+      "results": "Überprüfte Ergebnisse",
+      "status": "Status",
+      "challenge": "Technische Herausforderung",
+      "architecture": "Architektur",
+      "implemented": "Umgesetzt",
+      "planned": "Geplant"
+    },
+    "groups": {
+      "professional": {
+        "title": "Berufliche Erfahrung",
+        "items": [
+          {
+            "id": "shopware-production",
+            "title": "Shopware-6-Entwicklung im Produktivbetrieb",
+            "contribution": "Ich habe an individuellen Shopware-6-Plugins, Checkout-Anpassungen, dem Upgrade von Shopware 6.6 auf 6.7 und der Synchronisation von Produkt- und Kundendaten mitgewirkt.",
+            "stack": "Shopware 6, PHP, Symfony, Twig"
+          }
+        ]
       },
-      {
-        "title": "Frontend-Komponenten",
-        "description": "Wiederverwendbare Frontend-Komponenten mit HTML, CSS und JavaScript im Praktikum umgesetzt und praktische React-Kenntnisse erweitert."
-      },
-      {
-        "title": "Bugfixing & Optimierung",
-        "description": "An Fehlersuche, Bugfixing und Performance-Verbesserungen gearbeitet, um bestehende Systeme stabiler und effizienter zu machen."
-      },
-      {
-        "title": "Ticketbasierte Entwicklung",
-        "description": "Features in strukturierten Ticketprozessen mit Design- und Backend-Teams zuverlässig vorangebracht."
-      },
-      {
-        "title": "E-Commerce-Erfahrung",
-        "description": "Praxisnahe Erfahrung mit Shopware sowie mit realen Shop-Prozessen, Feature-Anfragen und technischer Wartung gesammelt."
-      },
-      {
-        "title": "Backend-Unterstützung",
-        "description": "Mit Kenntnissen in PHP, SQL und Node.js Projekte unterstützt und dadurch Full-Stack-Abläufe besser verstanden."
-      },
-      {
-        "title": "Versionsverwaltung",
-        "description": "Git, GitLab und Bitbucket in kollaborativen Umgebungen genutzt und moderne Entwicklungsabläufe praktisch vertieft."
-      },
-      {
-        "title": "Informatikstudium",
-        "description": "Bachelor of Science in Informatik an der Technischen Hochschule Mittelhessen abgeschlossen und dabei ein starkes Interesse an praxisnaher Softwareentwicklung entwickelt."
-      },
-      {
-        "title": "Sprachen & Kommunikation",
-        "description": "Sicher in Arabisch, Deutsch und Englisch sowie zusätzliche Kenntnisse in Griechisch, Indonesisch und Polnisch."
-      },
-      {
-        "title": "Offen für Möglichkeiten",
-        "description": "Dieses Portfolio zeigt meinen Werdegang und ich freue mich über Gespräche zu Webentwicklung, Frontend Engineering und E-Commerce-Projekten."
+      "personal": {
+        "title": "Persönliche Projekte",
+        "items": [
+          {
+            "id": "airbnb-management",
+            "title": "Airbnb-Verwaltungsanwendung",
+            "summary": "Eine persönliche Full-Stack-Anwendung zur Verwaltung von Unterkünften und zur Automatisierung von Geschäftsprozessen.",
+            "stack": "React, TypeScript, PHP, SQL",
+            "status": "In aktiver Entwicklung",
+            "architecture": "Frontend mit React und TypeScript, Backend mit PHP und eine SQL-Datenbank.",
+            "implemented": "Sitzungsbasierte Anmeldung und die Funktion „Angemeldet bleiben“ wurden bereits implementiert und getestet."
+          },
+          {
+            "id": "personal-shopware-plugin",
+            "title": "Eigenes Shopware-Plugin",
+            "status": "In Entwicklung"
+          }
+        ]
       }
-    ]
-  },
-  "files": {
-    "title": "Dateien",
-    "intro": "Öffne oder lade die folgenden Dokumente herunter, um einen schnellen Überblick über meinen Hintergrund und meine Qualifikationen zu erhalten.",
-    "items": [
-      {
-        "title": "Lebenslauf",
-        "description": "Ein vollständiger Überblick über mein Profil, meine Kenntnisse, meine Ausbildung und meine Berufserfahrung.",
-        "slug": "rafat-khalid-ahmed-ibrahim-cv"
-      },
-      {
-        "title": "Berufserfahrung",
-        "description": "Eine fokussierte Zusammenfassung meiner Aufgaben, Tools und Entwicklungserfahrung im professionellen Umfeld.",
-        "slug": "working-experience"
-      },
-      {
-        "title": "Praktikum",
-        "description": "Ein kurzes Dokument zu meiner Praktikumszeit, Frontend-Arbeit, React-Einarbeitung und API-bezogenem Lernen.",
-        "slug": "praktikum"
-      },
-      {
-        "title": "Bachelorabschluss",
-        "description": "Eine kurze Zusammenfassung meines Bachelor of Science in Informatik und meines akademischen Hintergrunds.",
-        "slug": "bachelor-degree"
-      }
-    ]
+    },
+    "links": {
+      "repository": "Repository",
+      "demo": "Live-Demo"
+    }
   },
   "contact": {
     "title": "Kontakt",
-    "intro": "Ich lebe in Gießen, Deutschland und bin offen für Möglichkeiten in Webentwicklung, Frontend und E-Commerce.",
+    "intro": "Ich lebe in Gießen, arbeite in Vollzeit und suche einen zusätzlichen Minijob in der Shopware-Entwicklung, in der Full-Stack-Entwicklung oder im E-Commerce. Ich übernehme eigenständig klar umrissene Aufgaben in der Shopware-Plugin-Entwicklung, Fehleranalyse und -behebung, bei Updates und Kompatibilitätsanpassungen, in der Storefront, bei API-Anbindungen und in der E-Commerce-Automatisierung.",
     "email": "E-Mail",
     "phone": "Telefon",
     "location": "Ort",
     "languages": "Sprachen",
-    "locationValue": "Frankfurter Straße 136, 35392 Gießen",
-    "languagePriority": ["Deutsch", "Englisch", "Arabisch"],
+    "locationValue": "Gießen, Deutschland",
+    "languagePriority": [
+      "Deutsch",
+      "Englisch",
+      "Arabisch"
+    ],
     "languageItems": [
-      { "name": "Arabisch", "level": "Muttersprache" },
-      { "name": "Deutsch", "level": "Fließend" },
-      { "name": "Englisch", "level": "Fließend" },
-      { "name": "Griechisch", "level": "Gute Kenntnisse" },
-      { "name": "Indonesisch", "level": "Grundkenntnisse" },
-      { "name": "Polnisch", "level": "Grundkenntnisse" }
+      {
+        "name": "Arabisch",
+        "level": "Muttersprache"
+      },
+      {
+        "name": "Deutsch",
+        "level": "Fließend"
+      },
+      {
+        "name": "Englisch",
+        "level": "Fließend"
+      },
+      {
+        "name": "Griechisch",
+        "level": "Gute Kenntnisse"
+      },
+      {
+        "name": "Indonesisch",
+        "level": "Grundkenntnisse"
+      },
+      {
+        "name": "Polnisch",
+        "level": "Grundkenntnisse"
+      }
     ]
   },
   "footer": {
-    "text": "Portfolio von Rafat Ibrahim, Webentwickler aus Gießen, Deutschland."
+    "text": "Rafat Ibrahim · Full-Stack-Softwareentwickler",
+    "backToTop": "Nach oben"
+  },
+  "cv": {
+    "download": "Lebenslauf herunterladen",
+    "request": "Lebenslauf anfragen"
   }
 }

@@ -1,71 +1,127 @@
-.vertical-timeline span {
-    color: white;
-    font-family: inherit;
+.current-role {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(1.5rem, 5vw, 4.5rem);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--accent-line);
+  border-radius: 6px;
 }
 
-.vertical-timeline p {
-    color: rgb(39, 40, 34);
+.current-role .current-role-status {
+  margin-block-end: 1rem;
+  color: var(--accent);
+  font: 550 0.82rem/1.5 var(--mono);
 }
 
-.vertical-timeline-element p {
-    color: rgb(39, 40, 34);
+.current-role h3 {
+  max-width: 15ch;
+  font-size: clamp(1.6rem, 3.8vw, 2.8rem);
+  font-weight: 620;
+  letter-spacing: -0.05em;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
 }
 
-.vertical-timeline-element h3 {
-    color: rgb(39, 40, 34);
+[dir="rtl"] .current-role h3 {
+  letter-spacing: normal;
 }
 
-.vertical-timeline-element h4 {
-    color: rgb(39, 40, 34);
+.current-role .role-stack {
+  margin-block-start: 1.6rem;
 }
 
-.vertical-timeline-element span {
-    color: rgb(39, 40, 34);
+.role-stack dt,
+.timeline-date {
+  color: var(--muted);
+  font: 500 0.82rem/1.5 var(--mono);
 }
 
-.vertical-timeline-element .vertical-timeline-element-date {
-    color: white;
-    font-family: inherit;
+.role-stack dd {
+  margin: 0.35rem 0 0;
+  color: var(--ink);
 }
 
-.svg-inline--fa {
-    color: white;
+.role-responsibilities {
+  display: grid;
+  gap: 0.7rem;
+  align-content: center;
+  margin: 0;
+  padding-inline-start: 1.1rem;
+  line-height: 1.55;
 }
 
-.timeline-rtl-layout {
-    direction: ltr;
+.role-responsibilities li::marker {
+  color: var(--accent);
 }
 
-.timeline-rtl-layout .vertical-timeline-element-content {
-    direction: rtl;
-    text-align: right;
+.career-history {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.85fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  margin-block-start: clamp(2rem, 5vw, 4.25rem);
 }
 
-.timeline-rtl-layout .vertical-timeline-element-content-arrow {
-    border-right: none !important;
-    border-left: 7px solid white !important;
+.career-timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0.85rem 0 0;
 }
 
-.timeline-rtl-layout .vertical-timeline-element-date {
-    direction: rtl;
-    text-align: left;
-    font-family: inherit;
+.timeline-entry {
+  display: grid;
+  gap: 0.55rem 1.25rem;
+  grid-template-columns: minmax(7.5rem, 0.42fr) minmax(0, 1fr);
+  padding: 1rem 0;
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid var(--line);
+  position: relative;
 }
 
-@media screen and (min-width: 1171px) {
-    .timeline-rtl-layout .vertical-timeline-element:nth-child(even):not(.vertical-timeline-element--left) .vertical-timeline-element-content-arrow,
-    .timeline-rtl-layout .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content-arrow {
-        border-left: none !important;
-        border-right: 7px solid white !important;
-    }
+.timeline-entry::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: -4px;
+  inset-block-start: 1.47rem;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-line);
 }
 
-@media screen and (max-width: 1170px) {
-    .vertical-timeline-element .vertical-timeline-element-date {
-        color: rgb(39, 40, 34);
-    }
+.timeline-entry h4 {
+  font-size: 1.03rem;
+  font-weight: 650;
+}
 
-    .timeline-rtl-layout .vertical-timeline-element-date {
-        text-align: right;
-    }
+.timeline-entry p:not(.timeline-date) {
+  margin-block-start: 0.25rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.timeline-employer {
+  color: var(--muted);
+}
+
+.career-history > :last-child .timeline-entry {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 760px) {
+  .current-role,
+  .career-history {
+    grid-template-columns: 1fr;
+  }
+
+  .current-role h3 {
+    max-width: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .timeline-entry {
+    grid-template-columns: 1fr;
+  }
 }

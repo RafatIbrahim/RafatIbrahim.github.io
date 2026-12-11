@@ -1,145 +1,93 @@
-import React, { useEffect, useState } from "react";
-import AppBar from '@mui/material/AppBar';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import CssBaseline from '@mui/material/CssBaseline';
-import DarkModeIcon from '@mui/icons-material/DarkMode';
-import Divider from '@mui/material/Divider';
-import Drawer from '@mui/material/Drawer';
-import IconButton from '@mui/material/IconButton';
-import LightModeIcon from '@mui/icons-material/LightMode';
-import List from '@mui/material/List';
-import ListIcon from '@mui/icons-material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemText from '@mui/material/ListItemText';
-import MenuIcon from '@mui/icons-material/Menu';
-import Toolbar from '@mui/material/Toolbar';
+import React, { useEffect, useRef, useState } from "react";
 import { useTranslation } from "../i18n/TranslationProvider";
-import { scrollToTarget } from "../lib/scroll";
 
-const drawerWidth = 240;
+const navItems = [
+  { label: 'nav.experience', href: '#history' },
+  { label: 'nav.projects', href: '#projects' },
+  { label: 'nav.expertise', href: '#expertise' },
+  { label: 'nav.contact', href: '#contact' },
+];
 
-function Navigation({ parentToChild, modeChange }: any) {
-  const { mode } = parentToChild;
+function Navigation({ mode, modeChange }: { mode: 'dark' | 'light'; modeChange: () => void }) {
   const { locale, setLocale, t } = useTranslation();
-
-  const navItems = [
-    [t('nav.skills'), 'expertise'],
-    [t('nav.journey'), 'history'],
-    [t('nav.highlights'), 'projects'],
-    [t('nav.files'), 'files'],
-    [t('nav.contact'), 'contact'],
-  ];
-
-  const [mobileOpen, setMobileOpen] = useState<boolean>(false);
-  const [scrolled, setScrolled] = useState<boolean>(false);
-
-  const handleDrawerToggle = () => {
-    setMobileOpen((prevState) => !prevState);
-  };
+  const menu = useRef<HTMLDialogElement>(null);
+  const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const navbar = document.getElementById("navigation");
-      if (navbar) {
-        setScrolled(window.scrollY > navbar.clientHeight);
-      }
+    if (!window.matchMedia) return;
+    const desktop = window.matchMedia('(min-width: 900px)');
+    const closeOnDesktop = (event: MediaQueryListEvent) => {
+      if (event.matches && menu.current?.open) menu.current.close();
     };
-
-    window.addEventListener('scroll', handleScroll);
-
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
+    desktop.addEventListener('change', closeOnDesktop);
+    return () => desktop.removeEventListener('change', closeOnDesktop);
   }, []);
 
-  const scrollToSection = (section: string) => {
-    const element = document.getElementById(section);
-    if (element) {
-      scrollToTarget(element);
-    }
-  };
-
-  const languageControl = (
-    <label className="language-switcher" aria-label={t('nav.language')}>
-      <select value={locale} onChange={(e) => setLocale(e.target.value as "en" | "de" | "ar")}>
-        <option value="en">English</option>
-        <option value="de">Deutsch</option>
-        <option value="ar">العربية</option>
-      </select>
-    </label>
-  );
-
-  const drawer = (
-    <Box className="navigation-bar-responsive" onClick={handleDrawerToggle} sx={{ textAlign: 'center' }}>
-      <p className="mobile-menu-top"><ListIcon />{t('nav.menu')}</p>
-      <Divider />
-      <List>
-        {navItems.map((item) => (
-          <ListItem key={item[1]} disablePadding>
-            <ListItemButton sx={{ textAlign: 'center' }} onClick={() => scrollToSection(item[1])}>
-              <ListItemText primary={item[0]} />
-            </ListItemButton>
-          </ListItem>
-        ))}
-        <ListItem>
-          <Box sx={{ width: '100%', display: 'flex', justifyContent: 'center', py: 1 }}>
-            {languageControl}
-          </Box>
-        </ListItem>
-      </List>
-    </Box>
-  );
-
   return (
-    <Box sx={{ display: 'flex' }}>
-      <CssBaseline />
-      <AppBar component="nav" id="navigation" className={`navbar-fixed-top${scrolled ? ' scrolled' : ''}`}>
-        <Toolbar className='navigation-bar'>
-          <IconButton
-            color="inherit"
-            aria-label="open drawer"
-            edge="start"
-            onClick={handleDrawerToggle}
-            sx={{ mr: 2, display: { sm: 'none' } }}
-          >
-            <MenuIcon />
-          </IconButton>
-          <div className="navigation-actions">
-            {mode === 'dark' ? (
-              <LightModeIcon onClick={() => modeChange()} />
-            ) : (
-              <DarkModeIcon onClick={() => modeChange()} />
-            )}
-            <Box sx={{ display: { xs: 'none', sm: 'flex' }, alignItems: 'center', gap: 1 }}>
-              {navItems.map((item) => (
-                <Button key={item[1]} onClick={() => scrollToSection(item[1])} sx={{ color: '#fff' }}>
-                  {item[0]}
-                </Button>
-              ))}
-              {languageControl}
-            </Box>
+    <header className="site-bar">
+      <div className="page-shell site-toolbar">
+        <a className="site-wordmark" href="#top">
+          <span className="site-mark" aria-hidden="true" />
+          {t('main.name')}
+        </a>
+        <nav id="navigation" aria-label={t('nav.navigation')} className="site-navigation">
+          <div className="desktop-nav-links">
+            {navItems.map(({ label, href }) => <a key={href} href={href}>{t(label)}</a>)}
           </div>
-        </Toolbar>
-      </AppBar>
-      <nav>
-        <Drawer
-          variant="temporary"
-          open={mobileOpen}
-          onClose={handleDrawerToggle}
-          ModalProps={{
-            keepMounted: true,
-          }}
-          sx={{
-            display: { xs: 'block', sm: 'none' },
-            '& .MuiDrawer-paper': { boxSizing: 'border-box', width: drawerWidth },
-          }}
-        >
-          {drawer}
-        </Drawer>
-      </nav>
-    </Box>
+          <div className="site-controls">
+            <select aria-label={t('nav.language')} value={locale} onChange={(event) => setLocale(event.target.value as typeof locale)}>
+              <option value="en" lang="en">English</option>
+              <option value="de" lang="de">Deutsch</option>
+              <option value="ar" lang="ar">العربية</option>
+            </select>
+            <button
+              type="button"
+              className="site-icon-button"
+              aria-label={t(mode === 'dark' ? 'nav.lightMode' : 'nav.darkMode')}
+              onClick={modeChange}
+            >
+              <span className={mode === 'dark' ? 'sun-icon' : 'moon-icon'} aria-hidden="true">{mode === 'dark' ? '☀︎' : ''}</span>
+            </button>
+            <button
+              type="button"
+              className="site-icon-button mobile-menu-button"
+              aria-label={t('nav.menu')}
+              aria-haspopup="dialog"
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-menu"
+              onClick={() => {
+                menu.current?.showModal();
+                setMobileOpen(true);
+              }}
+            >
+              <span className="menu-icon" aria-hidden="true" />
+            </button>
+          </div>
+        </nav>
+      </div>
+      <dialog
+        ref={menu}
+        id="mobile-menu"
+        className="site-drawer"
+        aria-labelledby="mobile-menu-title"
+        onClose={() => setMobileOpen(false)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) menu.current?.close();
+        }}
+      >
+        <nav id="mobile-navigation" aria-label={t('nav.navigation')}>
+          <div className="drawer-heading">
+            <strong id="mobile-menu-title">{t('nav.menu')}</strong>
+            <button type="button" className="site-icon-button" aria-label={t('nav.closeMenu')} onClick={() => menu.current?.close()}>
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+          {navItems.map(({ label, href }) => (
+            <a key={href} href={href} onClick={() => menu.current?.close()}>{t(label)}</a>
+          ))}
+        </nav>
+      </dialog>
+    </header>
   );
 }
 

@@ -1,27 +1,15 @@
 {
   "files": {
-    "main.css": "./static/css/main.227f913d.css",
-    "main.js": "./static/js/main.1001ca46.js",
-    "static/js/453.b05d8aa5.chunk.js": "./static/js/453.b05d8aa5.chunk.js",
-    "static/media/mock10.png": "./static/media/mock10.2d05b02ba569a430a255.png",
-    "static/media/mock09.png": "./static/media/mock09.e18677ccfc932e52d754.png",
-    "static/media/mock08.png": "./static/media/mock08.13f46873fdbd382f4b76.png",
-    "static/media/mock04.png": "./static/media/mock04.f7b5679efade992a078c.png",
-    "static/media/bg-light.png": "./static/media/bg-light.bac0efb485244a522981.png",
-    "static/media/mock07.png": "./static/media/mock07.3f1110f482232b33c6a2.png",
-    "static/media/mock05.png": "./static/media/mock05.4faafa70d200d1519a34.png",
-    "static/media/mock06.png": "./static/media/mock06.ea816617e0d0fa0f63ca.png",
-    "static/media/bg-dark.png": "./static/media/bg-dark.f420c6b8458af72de935.png",
-    "static/media/mock01.png": "./static/media/mock01.61bd486a54bf6e17ee5a.png",
-    "static/media/mock02.png": "./static/media/mock02.bced48ae9cdda3acf1a3.png",
-    "static/media/mock03.png": "./static/media/mock03.a4600719e0b5d2a3155b.png",
-    "index.html": "./index.html",
-    "main.227f913d.css.map": "./static/css/main.227f913d.css.map",
-    "main.1001ca46.js.map": "./static/js/main.1001ca46.js.map",
-    "453.b05d8aa5.chunk.js.map": "./static/js/453.b05d8aa5.chunk.js.map"
+    "main.css": "/static/css/main.9593b5b1.css",
+    "main.js": "/static/js/main.08590044.js",
+    "static/media/bg-light.webp": "/static/media/bg-light.8257389a9535826f19bd.webp",
+    "static/media/bg-dark.webp": "/static/media/bg-dark.356f9d162f3511121f81.webp",
+    "static/media/bg-light-mobile.webp": "/static/media/bg-light-mobile.df441ca84840668f065b.webp",
+    "static/media/bg-dark-mobile.webp": "/static/media/bg-dark-mobile.06dfc8624de4b2cfa563.webp",
+    "index.html": "/index.html"
   },
   "entrypoints": [
-    "static/css/main.227f913d.css",
-    "static/js/main.1001ca46.js"
+    "static/css/main.9593b5b1.css",
+    "static/js/main.08590044.js"
   ]
 }

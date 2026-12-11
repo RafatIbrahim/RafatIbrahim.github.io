@@ -1,177 +1,200 @@
 {
   "meta": {
-    "title": "Rafat Ibrahim | Web Developer"
+    "title": "Rafat Ibrahim | Shopware 6 & Full-Stack Developer",
+    "description": "Full-stack developer specializing in Shopware 6 plugin development, e-commerce integrations and upgrades. Open to a Minijob in Germany."
   },
   "nav": {
-    "skills": "Skills",
-    "journey": "Journey",
-    "highlights": "Highlights",
-    "files": "Files",
+    "experience": "Experience",
+    "projects": "Selected Work",
+    "expertise": "Expertise",
     "contact": "Contact",
     "menu": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "lightMode": "Switch to light mode",
+    "darkMode": "Switch to dark mode",
+    "closeMenu": "Close menu",
+    "navigation": "Main navigation",
+    "skipToContent": "Skip to main content"
   },
   "main": {
     "name": "Rafat Ibrahim",
-    "role": "Software Developer",
-    "roles": [
-      "Software Developer",
-      "Full-Stack",
-      "Application Developer",
-      "Webapp Developer"
-    ]
+    "role": "Full-Stack Software Developer",
+    "specialization": "Shopware 6 & E-Commerce",
+    "degree": "B.Sc. Computer Science",
+    "availability": "I work full-time as a software developer and am open to an additional Minijob in Germany.",
+    "viewProjects": "View Projects"
   },
   "expertise": {
-    "title": "Skills",
-    "sections": [
-      {
+    "title": "Expertise",
+    "areas": {
+      "shopware": {
+        "title": "Shopware & E-Commerce",
+        "description": "I develop Shopware 6 plugins with Symfony and Twig, integrate e-commerce systems, maintain and upgrade existing installations, and investigate performance issues."
+      },
+      "backend": {
+        "title": "Backend & Architecture",
+        "description": "I build REST APIs with PHP and Node.js and design relational databases using SQL and Prisma."
+      },
+      "frontend": {
         "title": "Frontend Development",
-        "description": "I build and improve web interfaces with React, JavaScript, HTML, CSS, and Twig. My recent work focuses on internal tools, shop systems, and maintainable user-facing features.",
-        "chips": ["React", "JavaScript", "HTML5", "CSS3", "Twig", "TypeScript", "SASS", "SQL", "REST APIs"]
-      },
-      {
-        "title": "Workflow & Collaboration",
-        "description": "I work confidently with version control, ticket-based development, and cross-functional collaboration. Daily work with Git, Docker, and team processes has strengthened my delivery and communication skills.",
-        "chips": ["Git", "GitLab", "Bitbucket", "Docker", "VS Code", "MS Teams", "Trello", "Ticketsystems", "Team Collaboration"]
-      },
-      {
-        "title": "Backend & E-Commerce",
-        "description": "I support web applications beyond the frontend with PHP, SQL, Node.js, and e-commerce platforms such as Shopware. My work includes bug fixing, performance optimization, and feature development in production environments.",
-        "chips": ["PHP", "Node.js", "Shopware", "WordPress", "Shopify", "Performance Optimization", "Bug Fixing"]
+        "description": "I develop responsive interfaces with React, TypeScript and JavaScript."
       }
-    ],
-    "stackLabel": "Tech stack:"
+    }
   },
   "timeline": {
-    "title": "Experience & Education",
+    "title": "Experience",
     "items": [
       {
+        "date": "Current · Full-time",
+        "title": "Full-Stack Software Developer",
         "type": "work",
-        "date": "07/2025 - Present",
+        "subtitle": ""
+      },
+      {
+        "type": "work",
+        "date": "Started July 2025",
         "title": "Web Developer - Working Student",
         "subtitle": "Intos Electronic AG, Giessen",
-        "description": "Further development of internal web tools with React, JavaScript, and PHP, plus bug fixing, performance optimization, and collaboration with design and backend teams."
+        "description": "Developed features and fixed issues in internal web tools using React, JavaScript and PHP."
       },
       {
         "type": "work",
         "date": "04/2025 - 06/2025",
         "title": "Web Developer - Internship",
         "subtitle": "Intos Electronic AG, Giessen",
-        "description": "Built frontend components with HTML, CSS, and JavaScript, learned React and API integrations, and contributed to ticket-based feature work and bug fixes."
+        "description": "Built frontend components and contributed to API integration and bug fixes."
       },
       {
         "type": "work",
         "date": "08/2021 - 03/2025",
         "title": "Student Assistant / Working Student",
         "subtitle": "Intos Electronic AG, Giessen",
-        "description": "Supported warehouse and shipping operations, worked with internal inventory systems, and strengthened reliability, organization, and teamwork in a fast-paced environment."
+        "description": "Supported shipping, warehouse operations and inventory processes."
       },
       {
         "type": "work",
         "date": "12/2018 - 09/2020",
         "title": "Operations Assistant",
         "subtitle": "Pretty Nail Shop 24",
-        "description": "Managed packaging, shipping, stock control, and day-to-day logistics while building flexibility, communication, and independent working habits."
+        "description": "Handled packaging, shipping and stock control."
       },
       {
         "type": "education",
         "date": "10/2021 - 11/2025",
         "title": "B.Sc. Computer Science",
         "subtitle": "Technische Hochschule Mittelhessen, Giessen",
-        "description": "Academic focus on software engineering, web development, and practical technical problem solving."
+        "description": "Completed a B.Sc. in Computer Science."
       }
+    ],
+    "previous": "Previous roles",
+    "education": "Education",
+    "stack": "Shopware 6, PHP, Symfony, Twig",
+    "responsibilities": [
+      "Develop custom Shopware 6 plugins using PHP, Symfony and Twig.",
+      "Upgrade Shopware from 6.6 to 6.7 and address plugin compatibility.",
+      "Implement e-commerce integrations and data synchronization.",
+      "Develop and maintain internal applications.",
+      "Debug and maintain production software and optimize performance."
     ]
   },
   "projects": {
-    "title": "Professional Highlights",
-    "items": [
-      {
-        "title": "Internal Web Tools",
-        "description": "Contributed to the continued development of internal web tools using React, JavaScript, and PHP in a professional company environment."
+    "title": "Selected Work",
+    "fields": {
+      "problem": "Business problem",
+      "solution": "Solution",
+      "contribution": "My contribution",
+      "stack": "Technology stack",
+      "functionality": "Functionality",
+      "results": "Verified results",
+      "status": "Status",
+      "challenge": "Technical challenge",
+      "architecture": "Architecture",
+      "implemented": "Implemented",
+      "planned": "Planned"
+    },
+    "groups": {
+      "professional": {
+        "title": "Professional experience",
+        "items": [
+          {
+            "id": "shopware-production",
+            "title": "Shopware 6 development in production",
+            "contribution": "I contributed to custom Shopware 6 plugins, checkout customization, the Shopware 6.6 → 6.7 upgrade, and product and customer data synchronization.",
+            "stack": "Shopware 6, PHP, Symfony, Twig"
+          }
+        ]
       },
-      {
-        "title": "Frontend Components",
-        "description": "Built reusable frontend components with HTML, CSS, and JavaScript during a web development internship and expanded practical React knowledge."
-      },
-      {
-        "title": "Bug Fixing & Optimization",
-        "description": "Worked on troubleshooting, bug fixing, and performance improvements to make existing systems more stable and efficient."
-      },
-      {
-        "title": "Ticket-Based Development",
-        "description": "Contributed to feature delivery through structured ticket systems, working closely with design and backend teams to move tasks forward reliably."
-      },
-      {
-        "title": "E-Commerce Exposure",
-        "description": "Gained hands-on experience with Shopware and worked around real-world shop processes, feature requests, and technical maintenance."
-      },
-      {
-        "title": "Backend Support",
-        "description": "Supported projects with PHP, SQL, and Node.js knowledge to better understand full-stack workflows and contribute beyond the UI layer."
-      },
-      {
-        "title": "Version Control Workflow",
-        "description": "Used Git, GitLab, and Bitbucket in collaborative environments and strengthened practical knowledge of modern development workflows."
-      },
-      {
-        "title": "Education in Computer Science",
-        "description": "Completed a Bachelor of Science in Computer Science at Technische Hochschule Mittelhessen with a strong interest in practical software development."
-      },
-      {
-        "title": "Languages & Communication",
-        "description": "Work comfortably in Arabic, German, and English and bring additional language knowledge in Greek, Indonesian, and Polish."
-      },
-      {
-        "title": "Open to Opportunities",
-        "description": "I am building this portfolio to showcase my development background and welcome conversations about web development, frontend engineering, and e-commerce projects."
+      "personal": {
+        "title": "Personal projects",
+        "items": [
+          {
+            "id": "airbnb-management",
+            "title": "Airbnb Management Application",
+            "summary": "A personal full-stack application for property management and business process automation.",
+            "stack": "React, TypeScript, PHP, SQL",
+            "status": "In active development",
+            "architecture": "React and TypeScript frontend, PHP backend, and SQL database.",
+            "implemented": "Session-based authentication and remember-me functionality were implemented and tested previously."
+          },
+          {
+            "id": "personal-shopware-plugin",
+            "title": "Personal Shopware plugin",
+            "status": "In development"
+          }
+        ]
       }
-    ]
-  },
-  "files": {
-    "title": "Files",
-    "intro": "Download or open the documents below for a quick view of my background and qualifications.",
-    "items": [
-      {
-        "title": "CV",
-        "description": "A complete overview of my profile, skills, education, and professional background.",
-        "slug": "rafat-khalid-ahmed-ibrahim-cv"
-      },
-      {
-        "title": "Working Experience",
-        "description": "A focused summary of my responsibilities, tools, and development experience in professional environments.",
-        "slug": "working-experience"
-      },
-      {
-        "title": "Praktikum",
-        "description": "A short document covering my internship period, frontend work, React onboarding, and API-related learning.",
-        "slug": "praktikum"
-      },
-      {
-        "title": "Bachelor Degree",
-        "description": "A brief summary of my Bachelor of Science in Computer Science and academic background.",
-        "slug": "bachelor-degree"
-      }
-    ]
+    },
+    "links": {
+      "repository": "Repository",
+      "demo": "Live demo"
+    }
   },
   "contact": {
-    "title": "Get In Touch",
-    "intro": "I am based in Giessen, Germany and open to web development, frontend, and e-commerce opportunities.",
+    "title": "Contact",
+    "intro": "I’m based in Gießen, Germany. I work full-time and am looking for an additional Minijob in Shopware, full-stack development or e-commerce. I independently take on scoped work in Shopware plugin development, bug fixing and troubleshooting, upgrades and plugin compatibility, storefront customization, API integrations, and e-commerce automation.",
     "email": "Email",
     "phone": "Phone",
     "location": "Location",
     "languages": "Languages",
-    "locationValue": "Frankfurter Strasse 136, 35392 Giessen",
-    "languagePriority": ["English", "German", "Arabic"],
+    "locationValue": "Gießen, Germany",
+    "languagePriority": [
+      "English",
+      "German",
+      "Arabic"
+    ],
     "languageItems": [
-      { "name": "Arabic", "level": "Native" },
-      { "name": "German", "level": "Fluent" },
-      { "name": "English", "level": "Fluent" },
-      { "name": "Greek", "level": "Good knowledge" },
-      { "name": "Indonesian", "level": "Basic knowledge" },
-      { "name": "Polish", "level": "Basic knowledge" }
+      {
+        "name": "Arabic",
+        "level": "Native"
+      },
+      {
+        "name": "German",
+        "level": "Fluent"
+      },
+      {
+        "name": "English",
+        "level": "Fluent"
+      },
+      {
+        "name": "Greek",
+        "level": "Good knowledge"
+      },
+      {
+        "name": "Indonesian",
+        "level": "Basic knowledge"
+      },
+      {
+        "name": "Polish",
+        "level": "Basic knowledge"
+      }
     ]
   },
   "footer": {
-    "text": "Portfolio of Rafat Ibrahim, web developer based in Giessen, Germany."
+    "text": "Rafat Ibrahim · Full-Stack Software Developer",
+    "backToTop": "Back to top"
+  },
+  "cv": {
+    "download": "Download CV",
+    "request": "Request CV"
   }
 }

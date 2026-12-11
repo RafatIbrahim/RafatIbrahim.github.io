@@ -1,44 +1,62 @@
 import React from "react";
-import '@fortawesome/free-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faBriefcase, faGraduationCap } from '@fortawesome/free-solid-svg-icons';
-import { VerticalTimeline, VerticalTimelineElement } from 'react-vertical-timeline-component';
-import 'react-vertical-timeline-component/style.min.css';
-import '../assets/styles/Timeline.scss';
 import { useTranslation } from "../i18n/TranslationProvider";
 
+type TimelineItem = {
+  type: string;
+  date: string;
+  title: string;
+  subtitle: string;
+  description?: string;
+};
+
 function Timeline() {
-  const { direction, t } = useTranslation();
-  const items = t('timeline.items') as Array<{ type: string; date: string; title: string; subtitle: string; description: string }>;
+  const { t } = useTranslation();
+  const [current, ...history] = t('timeline.items') as TimelineItem[];
+  const education = history.filter((item) => item.type === 'education');
+  const previousRoles = history.filter((item) => item.type === 'work');
+  const responsibilities = t('timeline.responsibilities') as string[];
+
+  const renderEntry = (item: TimelineItem) => (
+    <li className="timeline-entry" key={item.title}>
+      <p className="timeline-date">{item.date}</p>
+      <div>
+        <h4>{item.title}</h4>
+        <p className="timeline-employer">{item.subtitle}</p>
+        <p>{item.description}</p>
+      </div>
+    </li>
+  );
 
   return (
-    <div id="history">
-      <div className="items-container">
-        <h1>{t('timeline.title')}</h1>
-        <VerticalTimeline className={direction === 'rtl' ? 'timeline-rtl-layout' : ''} layout="2-columns" animate={true}>
-          {items.map((item) => (
-            <VerticalTimelineElement
-              key={`${item.date}-${item.title}`}
-              className={`vertical-timeline-element--${item.type}`}
-              contentStyle={{
-                background: 'white',
-                color: 'rgb(39, 40, 34)',
-                textAlign: direction === 'rtl' ? 'right' : 'left',
-                direction,
-              }}
-              contentArrowStyle={{ borderRight: '7px solid  white' }}
-              date={item.date}
-              iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
-              icon={<FontAwesomeIcon icon={item.type === 'education' ? faGraduationCap : faBriefcase} />}
-            >
-              <h3 className="vertical-timeline-element-title">{item.title}</h3>
-              <h4 className="vertical-timeline-element-subtitle">{item.subtitle}</h4>
-              <p>{item.description}</p>
-            </VerticalTimelineElement>
-          ))}
-        </VerticalTimeline>
+    <section className="site-section" id="history" tabIndex={-1}>
+      <div className="page-shell">
+        <h2 className="section-title">{t('timeline.title')}</h2>
+        <article className="current-role">
+          <div>
+            <p className="current-role-status">{current.date}</p>
+            <h3>{current.title}</h3>
+            {current.subtitle && <p className="timeline-employer">{current.subtitle}</p>}
+            <dl className="role-stack">
+              <dt>{t('projects.fields.stack')}</dt>
+              <dd>{t('timeline.stack')}</dd>
+            </dl>
+          </div>
+          <ul className="role-responsibilities">
+            {responsibilities.map((responsibility) => <li key={responsibility}>{responsibility}</li>)}
+          </ul>
+        </article>
+        <div className="career-history">
+          <div>
+            <h3 className="section-label">{t('timeline.previous')}</h3>
+            <ol className="career-timeline">{previousRoles.map(renderEntry)}</ol>
+          </div>
+          <div>
+            <h3 className="section-label">{t('timeline.education')}</h3>
+            <ul className="career-timeline">{education.map(renderEntry)}</ul>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
 

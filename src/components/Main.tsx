@@ -1,55 +1,30 @@
-import React, { useEffect, useState } from "react";
-import EmailIcon from '@mui/icons-material/Email';
-import PhoneIcon from '@mui/icons-material/Phone';
-import '../assets/styles/Main.scss';
+import React from "react";
 import { useTranslation } from "../i18n/TranslationProvider";
-import RoleTypewriter from "./RoleTypewriter";
-import { FollowingEyes } from "./FollowingEyes";
+import CvLink from "./CvLink";
 
 function Main() {
   const { t } = useTranslation();
-  const [eyesScale, setEyesScale] = useState(1);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      const progress = Math.min(window.scrollY / 240, 1);
-      setEyesScale(1 - (progress * 0.5));
-    };
-
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
-
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
 
   return (
-    <div className="container">
-      <div
-        className="hero-eyes-fixed-layer"
-        style={{ transform: `scale(${eyesScale})` }}
-      >
-        <div className="hero-eyes-shell hero-eyes-floating">
-          <FollowingEyes size={88} className="hero-eyes" />
+    <header className="hero" id="top">
+      <div className="hero-wave" aria-hidden="true" />
+      <div className="page-shell hero-inner">
+        <p className="hero-specialization">{t('main.specialization')}</p>
+        <h1>{t('main.name')}</h1>
+        <div className="hero-details">
+          <p className="hero-role">{t('main.role')}</p>
+          <p className="hero-degree">{t('main.degree')}</p>
+          <p className="hero-availability">{t('main.availability')}</p>
+        </div>
+        <div className="portfolio-actions">
+          <a className="portfolio-action portfolio-action-primary" href="#projects">
+            {t('main.viewProjects')} <span className="action-icon" aria-hidden="true">↗</span>
+          </a>
+          <CvLink />
+          <a className="portfolio-action text-action" href="#contact">{t('nav.contact')}</a>
         </div>
       </div>
-      <div className="about-section">
-        <div className="content">
-          <div className="social_icons">
-            <a href="mailto:rafatkhalid.29@gmail.com" aria-label="Send email to Rafat Khalid Ahmed Ibrahim"><EmailIcon /></a>
-            <a href="tel:+4915222823373" aria-label="Call Rafat Khalid Ahmed Ibrahim"><PhoneIcon /></a>
-          </div>
-          <h1>{t('main.name')}</h1>
-          <RoleTypewriter />
-
-          <div className="mobile_social_icons">
-            <a href="mailto:rafatkhalid.29@gmail.com" aria-label="Send email to Rafat Khalid Ahmed Ibrahim"><EmailIcon /></a>
-            <a href="tel:+4915222823373" aria-label="Call Rafat Khalid Ahmed Ibrahim"><PhoneIcon /></a>
-          </div>
-        </div>
-      </div>
-    </div>
+    </header>
   );
 }
 

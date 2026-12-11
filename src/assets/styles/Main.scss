@@ -1,375 +1,120 @@
-.dark-mode .about-section {
-    background-color: rgba(0, 0, 0, 0.2);
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: calc(var(--nav-height) + clamp(4.5rem, 9.5vw, 8.5rem)) clamp(4rem, 10vw, 8rem);
 }
 
-.about-section {
-    display: flex;
-    gap: 30px;
-    justify-content: flex-start;
-    align-items: center;
-    width: 100%;
-    padding: 0px 15%;
-    min-height: 700px;
-    background-image: url("../images/bg-dark.png");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: fixed;
-    background-position: center;
+.hero-wave {
+  position: absolute;
+  z-index: -1;
+  inset-block: var(--nav-height) 0;
+  inset-inline: max(28%, calc(50% - 13rem)) 0;
+  background: url("../images/bg-dark.webp") 68% 50% / cover no-repeat;
+  opacity: 0.92;
+  mask-image: radial-gradient(ellipse at 68% 49%, #000 32%, transparent 76%);
+  pointer-events: none;
 }
 
-.hero-eyes-fixed-layer {
-    position: fixed;
-    left: 16px;
-    top: 80px;
-    z-index: 24;
-    pointer-events: none;
-    transform-origin: top left;
-    transition: transform 0.18s ease-out;
+.light-mode .hero-wave {
+  background-image: url("../images/bg-light.webp");
+  opacity: 0.85;
 }
 
-.about-section .content {
-    text-align: left;
-    z-index: 2;
-
-    .social_icons {
-        display: flex;
-        flex-direction: row;
-        gap: 10px;
-        color: white;
-
-        svg {
-            font-size: 1.8em;
-        }
-    }
-
-    .mobile_social_icons {
-        display: none;
-    }
-
-    p {
-        font-size: 1.5em;
-        margin-block-start: 0px;
-        margin-block-end: 0px;
-    }
-
-    h1 {
-        font-size: 5em;
-        margin-block-start: 0px;
-        margin-block-end: 0px;
-    }
+[dir="rtl"] .hero-wave {
+  background-position: 26% 50%;
+  mask-image: radial-gradient(ellipse at 35% 49%, #000 30%, transparent 76%);
 }
 
-.role-typewriter {
-    margin-top: 18px;
-    width: min(100%, 640px);
-
-    svg {
-        width: 100%;
-        height: auto;
-        overflow: visible;
-    }
+.hero .hero-specialization {
+  color: var(--accent);
+  font: 550 clamp(0.78rem, 1.5vw, 0.92rem)/1.5 var(--mono);
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
 }
 
-.role-typewriter-rtl-shell {
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-end;
-    gap: 2px;
-    min-height: 92px;
-    padding: 18px 20px 16px;
-    border: 2px solid rgba(255, 255, 255, 0.16);
-    border-radius: 22px;
-    background: rgba(255, 255, 255, 0.05);
-    overflow: hidden;
-    direction: rtl;
+.hero h1 {
+  margin-block: 0.6rem 0.85rem;
+  font-size: clamp(3.25rem, 8.25vw, 7.6rem);
+  font-weight: 680;
+  line-height: 0.98;
+  letter-spacing: -0.085em;
 }
 
-.role-typewriter-rtl-text {
-    display: inline-block;
-    white-space: nowrap;
-    overflow: hidden;
-    color: #ffffff;
-    font-family: 'Segoe UI', Tahoma, sans-serif;
-    font-size: 28px;
-    font-weight: 600;
-    line-height: 1.35;
-    text-align: right;
-    padding-bottom: 2px;
+.hero .hero-role {
+  font-size: clamp(1.28rem, 3.2vw, 2.25rem);
+  font-weight: 570;
+  letter-spacing: -0.037em;
+  line-height: 1.2;
 }
 
-.role-typewriter-rtl-caret {
-    flex: 0 0 auto;
-    color: #8f79ff;
-    font-family: 'Segoe UI', Tahoma, sans-serif;
-    font-size: 34px;
-    font-weight: 700;
-    line-height: 1.1;
-    animation: caretBlink 1s steps(1) infinite;
+.hero .hero-degree {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.94rem;
 }
 
-.role-typewriter-measure {
-    position: absolute;
-    visibility: hidden;
-    pointer-events: none;
-    white-space: nowrap;
+.hero .hero-availability {
+  max-width: 42ch;
+  margin-top: 1.35rem;
+  color: var(--muted);
+  font-size: clamp(0.99rem, 1.6vw, 1.12rem);
+  line-height: 1.65;
 }
 
-.typewriter-shell {
-    fill: rgba(255, 255, 255, 0.05);
-    stroke: rgba(255, 255, 255, 0.16);
-    stroke-width: 2;
+.hero .portfolio-actions {
+  margin-top: 1.65rem;
 }
 
-.typewriter-text {
-    fill: url(#roleGradient);
-    font-family: 'IBM Plex Mono', 'Courier New', monospace;
-    font-size: 30px;
-    font-weight: 600;
-    letter-spacing: 0.02em;
+[dir="rtl"] .hero h1,
+[dir="rtl"] .hero .hero-role,
+[dir="rtl"] .hero .hero-specialization {
+  letter-spacing: normal;
 }
 
-.typewriter-caret-text {
-    fill: #8f79ff;
-    font-family: 'IBM Plex Mono', 'Courier New', monospace;
-    font-size: 34px;
-    font-weight: 700;
-    animation: caretBlink 1s steps(1) infinite;
+@media (max-width: 700px) {
+  .hero {
+    padding-block: calc(var(--nav-height) + 4rem) 4rem;
+  }
+
+  .hero-wave,
+  [dir="rtl"] .hero-wave {
+    inset: 3rem 0 auto;
+    height: 23rem;
+    background-image: url("../images/bg-dark-mobile.webp");
+    background-position: 67% center;
+    mask-image: radial-gradient(ellipse at 88% 40%, #000 4%, transparent 66%);
+    opacity: 0.55;
+  }
+
+  [dir="rtl"] .hero-wave {
+    background-position: 28% center;
+    mask-image: radial-gradient(ellipse at 12% 40%, #000 4%, transparent 66%);
+  }
+
+  .light-mode .hero-wave {
+    background-image: url("../images/bg-light-mobile.webp");
+    opacity: 0.42;
+  }
 }
 
-.rtl-mode .typewriter-text,
-.rtl-mode .typewriter-caret-text {
-    font-family: 'Segoe UI', Tahoma, sans-serif;
-}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-inner > * {
+    animation: hero-entrance 560ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+  }
 
-.rtl-mode .typewriter-text {
-    font-size: 28px;
-    letter-spacing: 0;
-}
+  .hero-inner h1 { animation-delay: 45ms; }
+  .hero-details { animation-delay: 90ms; }
+  .hero-inner .portfolio-actions { animation-delay: 135ms; }
+  .hero-wave { animation: wave-entrance 1.35s ease-out both; }
 
-.light-mode .typewriter-shell {
-    fill: rgba(0, 0, 0, 0.04);
-    stroke: rgba(0, 0, 0, 0.16);
-}
+  @keyframes hero-entrance {
+    from { opacity: 0.88; transform: translateY(11px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 
-.light-mode .typewriter-text,
-.light-mode .typewriter-caret-text {
-    fill: #0d1116;
-}
-
-.light-mode .role-typewriter-rtl-shell {
-    border-color: rgba(0, 0, 0, 0.14);
-    background: rgba(0, 0, 0, 0.03);
-}
-
-.light-mode .role-typewriter-rtl-text {
-    color: #0d1116;
-}
-
-.light-mode .about-section .content .social_icons,
-.light-mode .about-section .content .mobile_social_icons {
-    color: #0d1116;
-}
-
-@keyframes caretBlink {
-    0%, 49% {
-        opacity: 1;
-    }
-
-    50%, 100% {
-        opacity: 0;
-    }
-}
-
-.hero-eyes-shell {
-    width: 108px;
-    height: 108px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06) 58%, rgba(255, 255, 255, 0.01) 100%);
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
-    backdrop-filter: blur(8px);
-}
-
-.hero-eyes-floating {
-    position: relative;
-}
-
-.hero-eyes {
-    width: 88px;
-    height: 88px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: auto;
-}
-
-.hero-eyes svg {
-    width: 100%;
-    height: 100%;
-    display: block;
-}
-
-.light-mode .hero-eyes-shell {
-    background: radial-gradient(circle at 30% 30%, rgba(30, 30, 40, 0.88), rgba(20, 20, 28, 0.68) 58%, rgba(10, 10, 14, 0.24) 100%);
-    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.2);
-}
-
-.rtl-mode .about-section {
-    flex-direction: row-reverse;
-    justify-content: flex-start;
-}
-
-.rtl-mode .about-section .content {
-    text-align: right;
-}
-
-.rtl-mode .role-typewriter {
-    margin-left: auto;
-    margin-right: 0;
-}
-
-.rtl-mode .about-section .content .social_icons,
-.rtl-mode .about-section .content .mobile_social_icons {
-    justify-content: flex-end;
-}
-
-.about p {
-    text-align: center;
-    padding-top: 30%;
-    padding-bottom: 30%;
-}
-
-@media screen {
-    @media (max-width: 567px) {
-        .nav-left{
-            padding-top: 20px;
-            float:left;
-        }
-
-        .nav-left img {
-            height: 35px
-        }
-
-        .nav-right {
-            float:right;
-        }
-
-        .nav-right li {
-            padding: 10px 15px;
-            list-style:none;
-            font-size:13px;
-            color:white;
-            width: 10%;
-        }
-
-        .nav-right ul {
-            list-style-type: none;
-            margin: 0px;
-            padding: 0px;
-        }
-
-        body {
-            width: 100%;
-        }
-
-        .about {
-            padding-left: 5%;
-            padding-right: 5%;
-            font-size: 12px;
-        }
-    }
-
-    @media (max-width:768px) {
-        .about-section h1 {
-            font-size: 4em !important;
-            text-align: left;
-        }
-
-        .about-section p {
-            text-align: left;
-        }
-
-        .typewriter-text {
-            font-size: 24px;
-        }
-
-        .typewriter-caret-text {
-            font-size: 28px;
-        }
-
-        .rtl-mode .typewriter-text {
-            font-size: 23px;
-        }
-
-        .role-typewriter-rtl-text {
-            font-size: 23px;
-            line-height: 1.4;
-        }
-
-        .role-typewriter-rtl-caret {
-            font-size: 28px;
-        }
-
-        .container {
-            display: initial;
-        }
-
-        .social_icons {
-            display: none !important;
-        }
-
-        .mobile_social_icons {
-            padding-top: 10px;
-            display: flex !important;
-            flex-direction: row;
-            gap: 10px;
-            color: white;
-    
-            svg {
-                font-size: 1.8em;
-            }
-        }
-
-        .about-section {
-            padding-top: 150px;
-            display: block;
-            padding-left: 0px;
-            padding-right: 0px;
-        }
-
-        .about-section .content {
-            width: 90%;
-            padding-left: 5%;
-            padding-right: 5%;
-            padding-bottom: 5%;
-        }
-
-        .hero-eyes-fixed-layer {
-            top: 88px;
-            left: 10px;
-        }
-
-        .hero-eyes-shell {
-            width: 92px;
-            height: 92px;
-        }
-
-        .hero-eyes {
-            width: 74px;
-            height: 74px;
-        }
-
-        .rtl-mode .about-section h1,
-        .rtl-mode .about-section p {
-            text-align: right;
-        }
-
-        .rtl-mode .role-typewriter {
-            margin-right: 0;
-            margin-left: 0;
-        }
-
-    }
+  @keyframes wave-entrance {
+    from { transform: translateY(10px) scale(1.025); }
+    to { transform: translateY(0) scale(1); }
+  }
 }

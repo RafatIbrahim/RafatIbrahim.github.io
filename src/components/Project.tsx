@@ -1,48 +1,48 @@
-import React from "react";
-import mock01 from '../assets/images/mock01.png';
-import mock02 from '../assets/images/mock02.png';
-import mock03 from '../assets/images/mock03.png';
-import mock04 from '../assets/images/mock04.png';
-import mock05 from '../assets/images/mock05.png';
-import mock06 from '../assets/images/mock06.png';
-import mock07 from '../assets/images/mock07.png';
-import mock08 from '../assets/images/mock08.png';
-import mock09 from '../assets/images/mock09.png';
-import mock10 from '../assets/images/mock10.png';
-import '../assets/styles/Project.scss';
+import React, { useEffect, useRef } from "react";
 import { useTranslation } from "../i18n/TranslationProvider";
 
-const projectImages = [mock10, mock09, mock08, mock07, mock06, mock05, mock04, mock03, mock02, mock01];
-const projectLinks = [
-  "mailto:rafatkhalid.29@gmail.com",
-  "mailto:rafatkhalid.29@gmail.com",
-  "tel:+4915222823373",
-  "mailto:rafatkhalid.29@gmail.com",
-  "mailto:rafatkhalid.29@gmail.com",
-  "mailto:rafatkhalid.29@gmail.com",
-  "mailto:rafatkhalid.29@gmail.com",
-  "mailto:rafatkhalid.29@gmail.com",
-  "tel:+4915222823373",
-  "mailto:rafatkhalid.29@gmail.com"
-];
+import CaseStudy, { type CaseStudyData } from './CaseStudy';
+
+const groups = ['professional', 'personal'] as const;
 
 function Project() {
   const { t } = useTranslation();
-  const items = t('projects.items') as Array<{ title: string; description: string }>;
+  const showcase = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (!showcase.current || typeof IntersectionObserver === 'undefined') return;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+        target.classList.add('project-revealed');
+        observer.unobserve(target);
+      });
+    }, { threshold: 0.12 });
+
+    showcase.current.querySelectorAll('.project').forEach((project) => observer.observe(project));
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <div className="projects-container" id="projects">
-      <h1>{t('projects.title')}</h1>
-      <div className="projects-grid">
-        {items.map((item, index) => (
-          <div className="project" key={item.title}>
-            <a href={projectLinks[index]}><img src={projectImages[index]} className="zoom" alt={item.title} width="100%" /></a>
-            <a href={projectLinks[index]}><h2>{item.title}</h2></a>
-            <p>{item.description}</p>
-          </div>
-        ))}
+    <section className="site-section project-section" id="projects" tabIndex={-1} ref={showcase}>
+      <div className="page-shell">
+        <h2 className="section-title">{t('projects.title')}</h2>
+        <div className="project-index">
+          {groups.map((group) => {
+            const items = t(`projects.groups.${group}.items`) as CaseStudyData[];
+
+            return (
+              <div className="project-group" key={group}>
+                <h3 className="section-label">{t(`projects.groups.${group}.title`)}</h3>
+                {items.map((item) => <CaseStudy key={item.id} item={item} />)}
+              </div>
+            );
+          })}
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
 

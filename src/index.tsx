@@ -1,19 +1,24 @@
 import React from 'react';
-import ReactDOM from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import './index.scss';
+import './assets/styles/Main.scss';
+import './assets/styles/Timeline.scss';
+import './assets/styles/Project.scss';
+import './assets/styles/Expertise.scss';
+import './assets/styles/Contact.scss';
+import './assets/styles/Footer.scss';
 import App from './App';
-import reportWebVitals from './reportWebVitals';
+import { localeFromPath } from './i18n/TranslationProvider';
 
-const root = ReactDOM.createRoot(
-  document.getElementById('root') as HTMLElement
-);
-root.render(
+const rootElement = document.getElementById('root') as HTMLElement;
+const app = (
   <React.StrictMode>
-    <App />
+    <App initialLocale={localeFromPath(window.location.pathname)} />
   </React.StrictMode>
 );
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+if (rootElement.hasAttribute('data-prerendered')) {
+  hydrateRoot(rootElement, app);
+} else {
+  createRoot(rootElement).render(app);
+}

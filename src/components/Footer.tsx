@@ -1,19 +1,15 @@
 import React from "react";
-import EmailIcon from '@mui/icons-material/Email';
-import PhoneIcon from '@mui/icons-material/Phone';
-import '../assets/styles/Footer.scss';
 import { useTranslation } from "../i18n/TranslationProvider";
 
 function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer>
-      <div>
-        <a href="mailto:rafatkhalid.29@gmail.com" aria-label="Send email to Rafat Khalid Ahmed Ibrahim"><EmailIcon /></a>
-        <a href="tel:+4915222823373" aria-label="Call Rafat Khalid Ahmed Ibrahim"><PhoneIcon /></a>
+    <footer className="site-footer">
+      <div className="page-shell footer-layout">
+        <p>{t('footer.text')}</p>
+        <a href="#top">{t('footer.backToTop')} <span className="action-icon" aria-hidden="true">↑</span></a>
       </div>
-      <p>{t('footer.text')}</p>
     </footer>
   );
 }

@@ -1,9 +1,7 @@
 export { default as Navigation } from "./Navigation";
 export { default as Footer } from "./Footer";
 export { default as Main } from "./Main";
-export { default as RoleTypewriter } from "./RoleTypewriter";
 export { default as Expertise } from "./Expertise";
 export { default as Timeline } from "./Timeline";
 export { default as Project } from "./Project";
-export { default as Files } from "./Files";
 export { default as Contact } from "./Contact";

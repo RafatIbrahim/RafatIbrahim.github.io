@@ -1,15 +1,29 @@
-footer {
-    text-align: center;
-    padding-top: 50px;
-    padding-bottom: 50px;
+.site-footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
 
-    svg {
-        width: 1.1em !important;
-        height: 1.1em !important;
-        margin-right: 10px;
-    }
+.footer-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  padding-block: 1.4rem;
+  font-size: 0.85rem;
+}
 
-    p {
-        font-size: 0.8em;
-    }
+.footer-layout a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+}
+
+.footer-layout a:hover {
+  color: var(--accent);
+}
+
+.footer-layout .action-icon {
+  font-size: 0.96rem;
 }
