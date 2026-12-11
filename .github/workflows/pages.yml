@@ -2,9 +2,6 @@ name: Deploy portfolio to GitHub Pages
 
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths: [.github/workflows/pages.yml]
 
 permissions:
   contents: read
