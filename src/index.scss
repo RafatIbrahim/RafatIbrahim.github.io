@@ -81,7 +81,6 @@ body {
 #history,
 #projects,
 #expertise,
-#faq,
 #contact {
   scroll-margin-top: var(--nav-height);
 }
@@ -305,7 +304,7 @@ body {
   border-top: 1px solid var(--line);
 }
 
-.faq-item, .technical-details {
+.technical-details {
   summary {
     display: flex;
     align-items: center;
@@ -337,13 +336,6 @@ body {
       &[open]::details-content { height: auto; opacity: 1; }
     }
   }
-}
-
-.faq-item {
-  border-top: 1px solid var(--line);
-
-  summary { padding-block: 1rem; font-size: clamp(1rem, 2vw, 1.2rem); }
-  p { color: var(--muted); line-height: 1.65; max-width: 72ch; padding-block-end: 1.2rem; }
 }
 
 .technical-details summary {

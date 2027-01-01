@@ -15,8 +15,7 @@
     "darkMode": "Switch to dark mode",
     "closeMenu": "Close menu",
     "navigation": "Main navigation",
-    "skipToContent": "Skip to main content",
-    "faq": "FAQ"
+    "skipToContent": "Skip to main content"
   },
   "main": {
     "portraitAlt": "Portrait of Rafat Ibrahim",
@@ -225,34 +224,5 @@
   "footer": {
     "text": "Rafat Ibrahim · Full-Stack Software Developer",
     "backToTop": "Back to top"
-  },
-  "faq": {
-    "title": "Frequently asked questions",
-    "items": [
-      [
-        "What software do you develop?",
-        "I build web applications, internal management tools, Shopware extensions and integrations between business systems."
-      ],
-      [
-        "Can you extend an existing application?",
-        "Yes. I review its architecture and interfaces to see how new features can fit into your current workflow."
-      ],
-      [
-        "Do you develop custom Shopware plugins?",
-        "Yes. Examples include checkout changes, product recommendations and integrations with inventory systems."
-      ],
-      [
-        "How could AI fit into our processes?",
-        "An agent could extract invoice data and send it for approval. We agree on what it may access and who reviews the results."
-      ],
-      [
-        "How does a project work?",
-        "We start with a conversation and define requirements. I implement and test the solution, then hand it over after a joint review."
-      ],
-      [
-        "What should I include in a project inquiry?",
-        "Describe the current process, the change you want and the systems involved. A few sentences are enough."
-      ]
-    ]
   }
 }

@@ -15,8 +15,7 @@
     "darkMode": "Dunklen Modus aktivieren",
     "closeMenu": "Menü schließen",
     "navigation": "Hauptnavigation",
-    "skipToContent": "Zum Hauptinhalt",
-    "faq": "FAQ"
+    "skipToContent": "Zum Hauptinhalt"
   },
   "main": {
     "portraitAlt": "Porträt von Rafat Ibrahim",
@@ -225,34 +224,5 @@
   "footer": {
     "text": "Rafat Ibrahim · Full-Stack-Softwareentwickler",
     "backToTop": "Nach oben"
-  },
-  "faq": {
-    "title": "Häufige Fragen",
-    "items": [
-      [
-        "Welche Softwarelösungen bieten Sie an?",
-        "Ich entwickle Webanwendungen, interne Verwaltungssysteme, Shopware-Erweiterungen und Schnittstellen zwischen Ihren Systemen."
-      ],
-      [
-        "Können bestehende Anwendungen erweitert werden?",
-        "Ja. Ich prüfe Architektur und Schnittstellen und kläre, wie sich die gewünschte Funktion in den bestehenden Betrieb einfügt."
-      ],
-      [
-        "Entwickeln Sie individuelle Shopware-Plugins?",
-        "Ja, etwa für eigene Checkout-Schritte, Produktempfehlungen oder den Datenaustausch mit Ihrer Warenwirtschaft."
-      ],
-      [
-        "Wie lässt sich KI in bestehende Prozesse integrieren?",
-        "Ein Agent kann beispielsweise Rechnungsdaten auslesen und zur Freigabe vorlegen. Wir legen fest, welche Daten er nutzen darf und wer das Ergebnis prüft."
-      ],
-      [
-        "Wie läuft eine Zusammenarbeit ab?",
-        "Nach einem Erstgespräch analysieren wir die Anforderungen. Ich setze die Lösung um, teste sie und übergebe sie nach gemeinsamer Prüfung."
-      ],
-      [
-        "Welche Informationen benötigen Sie für eine Projektanfrage?",
-        "Eine kurze Beschreibung des aktuellen Ablaufs, des Ziels und der beteiligten Systeme reicht für den Einstieg."
-      ]
-    ]
   }
 }

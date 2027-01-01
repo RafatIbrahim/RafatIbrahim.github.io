@@ -6,7 +6,6 @@ import { localeFromPath, translations } from './i18n/TranslationProvider';
 test.each(['en', 'de', 'ar'] as const)('keeps professional case studies confidential in %s', locale => {
   const { container } = render(<App initialLocale={locale} />);
   const projects = translations[locale].projects;
-  expect(container.querySelectorAll('#faq summary')).toHaveLength(6);
   expect(container.querySelectorAll('.role-responsibilities li')).toHaveLength(4);
   expect(container.querySelectorAll('footer a[hreflang]')).toHaveLength(3);
   const group = container.querySelector('.project-group')!;
@@ -62,7 +61,7 @@ test('shows the portfolio navigation and localizes the service actions', () => {
     mainEntity: { jobTitle: translations.en.main.role },
   });
   expect(navigation.getAllByRole('link').map((link) => link.textContent)).toEqual([
-    'Projects', 'Expertise', 'Experience', 'FAQ', 'Contact',
+    'Projects', 'Expertise', 'Experience', 'Contact',
   ]);
   expect(screen.getByText('Full-Stack Software Developer', { selector: '.hero-role' })).toBeVisible();
   expect(screen.getByRole('link', { name: 'View Projects' })).toHaveAttribute('href', '#projects');
@@ -79,7 +78,7 @@ test('shows the portfolio navigation and localizes the service actions', () => {
   expect(JSON.parse(profile.textContent!).inLanguage).toBe('de');
   profile.remove();
   expect(navigation.getAllByRole('link').map((link) => link.textContent)).toEqual([
-    'Projekte', 'Fachgebiete', 'Berufserfahrung', 'FAQ', 'Kontakt',
+    'Projekte', 'Fachgebiete', 'Berufserfahrung', 'Kontakt',
   ]);
   expect(screen.getByRole('link', { name: 'Projekte ansehen' })).toHaveAttribute('href', '#projects');
   expect(hero.getByRole('link', { name: 'Kontakt aufnehmen' })).toHaveAttribute('href', '#contact');

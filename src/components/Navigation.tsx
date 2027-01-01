@@ -5,7 +5,6 @@ const navItems = [
   { label: 'nav.projects', href: '#projects' },
   { label: 'nav.expertise', href: '#expertise' },
   { label: 'nav.experience', href: '#history' },
-  { label: 'nav.faq', href: '#faq' },
   { label: 'nav.contact', href: '#contact' },
 ];
 

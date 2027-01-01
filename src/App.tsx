@@ -26,7 +26,7 @@ function AppContent() {
         const targets = [
             '.site-section', '.section-title', '.section-label', '.current-role', '.timeline-entry',
             '.project-heading', '.project-content', '.project-symbol', '.project-preview',
-            '.faq-item', '.expertise-area', '.contact-intro > p', '.contact-email', '.contact-details dl > div',
+            '.expertise-area', '.contact-intro > p', '.contact-email', '.contact-details dl > div',
             '.contact-details h3', '.contact-languages li',
         ];
         document.querySelectorAll(targets.join(',')).forEach(element => {
@@ -49,17 +49,6 @@ function AppContent() {
             <Project />
             <Expertise />
             <Timeline />
-            <section id="faq" className="site-section" tabIndex={-1}>
-              <div className="page-shell">
-                <h2 className="section-title">{t('faq.title')}</h2>
-                {t('faq.items').map(([question, answer]: string[]) => (
-                  <details className="faq-item" key={question}>
-                    <summary>{question}</summary>
-                    <p>{answer}</p>
-                  </details>
-                ))}
-              </div>
-            </section>
             <Contact />
         </main>
         <Footer />
