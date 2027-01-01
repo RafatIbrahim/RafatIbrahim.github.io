@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Rafat Ibrahim | Shopware 6 & Full-Stack Developer",
-    "description": "Full-stack developer specializing in Shopware 6 plugin development, e-commerce integrations and upgrades. Open to a Minijob in Germany."
+    "title": "Rafat Ibrahim | Software Developer",
+    "description": "Software development for businesses, from custom web applications and Shopware 6 e-commerce solutions to API integration and AI-powered process automation."
   },
   "nav": {
     "experience": "Experience",
-    "projects": "Selected Work",
+    "projects": "Projects",
     "expertise": "Expertise",
     "contact": "Contact",
     "menu": "Menu",
@@ -19,9 +19,10 @@
   "main": {
     "name": "Rafat Ibrahim",
     "role": "Full-Stack Software Developer",
-    "specialization": "Shopware 6 & E-Commerce",
+    "specialization": "SOFTWARE DEVELOPER & E-COMMERCE",
     "degree": "B.Sc. Computer Science",
-    "availability": "I work full-time as a software developer and am open to an additional Minijob in Germany.",
+    "intro": "Custom software, modern web applications and AI integrations tailored to your business processes and the systems you already use.",
+    "getInTouch": "Get in touch",
     "viewProjects": "View Projects"
   },
   "expertise": {
@@ -29,15 +30,15 @@
     "areas": {
       "shopware": {
         "title": "Shopware & E-Commerce",
-        "description": "I develop Shopware 6 plugins with Symfony and Twig, integrate e-commerce systems, maintain and upgrade existing installations, and investigate performance issues."
+        "description": "Custom Shopware 6 plugins, integrations and extensions for your online store. Services include automating business processes, migrating systems and improving store performance."
       },
-      "backend": {
-        "title": "Backend & Architecture",
-        "description": "I build REST APIs with PHP and Node.js and design relational databases using SQL and Prisma."
+      "software": {
+        "title": "Custom Software & Web Applications",
+        "description": "Software tailored to your operations, from internal management systems and interactive dashboards to complete web applications with well-designed databases and integrated APIs."
       },
-      "frontend": {
-        "title": "Frontend Development",
-        "description": "I develop responsive interfaces with React, TypeScript and JavaScript."
+      "ai": {
+        "title": "AI Integration & Automation",
+        "description": "Bring AI into your existing applications and business processes. Custom AI agents, reusable skills and automated workflows can process data, analyze documents and handle repetitive tasks."
       }
     }
   },
@@ -84,8 +85,20 @@
     ]
   },
   "projects": {
-    "title": "Selected Work",
+    "gallery": {
+      "previous": "Previous screenshot",
+      "next": "Next screenshot",
+      "expand": "Enlarge",
+      "close": "Close",
+      "desktop": "Laptop",
+      "mobile": "Phone"
+    },
+    "title": "Projects",
+    "confidentiality": "The source code and original screens are confidential and cannot be shared publicly.",
     "fields": {
+      "verification": "Testing and delivery",
+      "objective": "Business objective",
+      "implementation": "Technical implementation",
       "problem": "Business problem",
       "solution": "Solution",
       "contribution": "My contribution",
@@ -103,10 +116,43 @@
         "title": "Professional experience",
         "items": [
           {
+            "id": "smart-reorder",
+            "title": "Shopware 6 – Smart Reorder Plugin",
+            "confidential": true,
+            "objective": "Make repeat orders easier by recommending products each customer bought recently or frequently.",
+            "contribution": "I independently developed a custom plugin as part of my employment and integrated it into Shopware’s existing CMS and shopping cart.",
+            "implementation": "I built reusable CMS elements and configurable blocks that display purchase history as product lists or sliders. Customers can add items directly to the cart. Both the administration and the responsive storefront support multiple languages.",
+            "stack": "Shopware 6, PHP, Symfony, Twig, JavaScript, SCSS"
+          },
+          {
             "id": "shopware-production",
             "title": "Shopware 6 development in production",
             "contribution": "I contributed to custom Shopware 6 plugins, checkout customization, the Shopware 6.6 → 6.7 upgrade, and product and customer data synchronization.",
             "stack": "Shopware 6, PHP, Symfony, Twig"
+          },
+          {
+            "id": "product-data-validation",
+            "title": "Product Data Validation & Monitoring Platform",
+            "confidential": true,
+            "objective": "Centralize product data checks, flag missing or inconsistent information, and monitor data quality over time.",
+            "contribution": "I independently designed and built this internal full-stack application to automate validation, classify errors and warnings, and process packaging data for reports.",
+            "implementation": "I separated the frontend, backend, and database. I built REST APIs for product search, bulk validation, monitoring, imports, and exports, with controllers handling requests, services applying business rules, and repositories managing data access.",
+            "stack": "React, TypeScript, Tailwind CSS, Node.js, Express, Prisma, MariaDB, REST APIs"
+          },
+          {
+            "id": "accounting-solutions",
+            "title": "Accounting Solutions",
+            "summary": "I built a responsive English and Arabic website for an Egyptian accounting firm, with left-to-right and right-to-left layouts.",
+            "functionality": "The salary calculator converts gross pay to net pay and back, factoring in tax and social insurance. Clients can request a consultation by form or WhatsApp.",
+            "architecture": "Next.js routes serve individual service pages and Markdown articles in both languages. Canonical URLs and structured data support SEO.",
+            "website": "https://accountingsolutions-eg.com/en/",
+            "screens": [
+              ["Homepage"],
+              ["Salary calculator"],
+              ["Services", "Accounting services"],
+              ["VAT article", "Consultation form"],
+              ["File tree"]
+            ]
           }
         ]
       },
@@ -115,38 +161,42 @@
         "items": [
           {
             "id": "airbnb-management",
-            "title": "Airbnb Management Application",
-            "summary": "A personal full-stack application for property management and business process automation.",
-            "stack": "React, TypeScript, PHP, SQL",
-            "status": "In active development",
-            "architecture": "React and TypeScript frontend, PHP backend, and SQL database.",
-            "implemented": "Session-based authentication and remember-me functionality were implemented and tested previously."
-          },
-          {
-            "id": "personal-shopware-plugin",
-            "title": "Personal Shopware plugin",
-            "status": "In development"
+            "title": "Property Management System",
+            "status": "In development · Private application",
+            "summary": "I independently built a full-stack application for short-term rentals. It tracks guest history and automates revenue, expense and daily balance calculations in USD and EGP.",
+            "challenge": "To show overlapping stays and same-day changeovers, I split bookings into half-day slots and placed overlapping stays on separate calendar rows.",
+            "architecture": "I built a React and TypeScript client and a PHP JSON API. Repositories link guests, properties and bookings in a MySQL-compatible database. PHP regenerates session IDs at sign-in and stores only hashes of persistent login tokens.",
+            "verification": "I checked sign-in, reporting and logout locally with Playwright. The GitHub Actions workflow defines PHP checks, the frontend build and deployment.",
+            "screens": [
+              ["Financial dashboard", "Mobile navigation"],
+              ["Reservation calendar"],
+              ["Revenue and expenses by year", "Annual comparison"],
+              ["Expense breakdown"],
+              ["Wallet balances in Arabic"]
+            ]
           }
         ]
       }
     },
     "links": {
+      "live": "Live Website",
       "repository": "Repository",
       "demo": "Live demo"
     }
   },
   "contact": {
     "title": "Contact",
-    "intro": "I’m based in Gießen, Germany. I work full-time and am looking for an additional Minijob in Shopware, full-stack development or e-commerce. I independently take on scoped work in Shopware plugin development, bug fixing and troubleshooting, upgrades and plugin compatibility, storefront customization, API integrations, and e-commerce automation.",
+    "intro": "Do you need custom software, new features for an existing application or a way to automate business processes with AI?",
+    "invitation": "Let’s discuss your requirements and find the right technical solution together.",
     "email": "Email",
     "phone": "Phone",
     "location": "Location",
     "languages": "Languages",
     "locationValue": "Gießen, Germany",
     "languagePriority": [
+      "Arabic",
       "English",
-      "German",
-      "Arabic"
+      "German"
     ],
     "languageItems": [
       {
@@ -178,9 +228,5 @@
   "footer": {
     "text": "Rafat Ibrahim · Full-Stack Software Developer",
     "backToTop": "Back to top"
-  },
-  "cv": {
-    "download": "Download CV",
-    "request": "Request CV"
   }
 }

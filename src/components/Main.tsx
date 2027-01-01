@@ -1,6 +1,5 @@
 import React from "react";
 import { useTranslation } from "../i18n/TranslationProvider";
-import CvLink from "./CvLink";
 
 function Main() {
   const { t } = useTranslation();
@@ -14,14 +13,13 @@ function Main() {
         <div className="hero-details">
           <p className="hero-role">{t('main.role')}</p>
           <p className="hero-degree">{t('main.degree')}</p>
-          <p className="hero-availability">{t('main.availability')}</p>
+          <p className="hero-availability">{t('main.intro')}</p>
         </div>
         <div className="portfolio-actions">
           <a className="portfolio-action portfolio-action-primary" href="#projects">
             {t('main.viewProjects')} <span className="action-icon" aria-hidden="true">↗</span>
           </a>
-          <CvLink />
-          <a className="portfolio-action text-action" href="#contact">{t('nav.contact')}</a>
+          <a className="portfolio-action text-action" href="#contact">{t('main.getInTouch')}</a>
         </div>
       </div>
     </header>

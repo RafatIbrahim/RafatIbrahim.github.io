@@ -1,5 +1,4 @@
 import React from 'react';
-import CvLink from "./CvLink";
 import { useTranslation } from "../i18n/TranslationProvider";
 
 function Contact() {
@@ -21,15 +20,10 @@ function Contact() {
         <div className="contact-intro">
           <h2 className="section-title">{t('contact.title')}</h2>
           <p>{t('contact.intro')}</p>
+          <p>{t('contact.invitation')}</p>
           <a className="contact-email" href="mailto:rafatkhalid.29@gmail.com">
             <bdi>rafatkhalid.29@gmail.com</bdi><span className="action-icon" aria-hidden="true">↗</span>
           </a>
-          <div className="portfolio-actions">
-            <CvLink />
-            <a className="portfolio-action text-action" href="https://github.com/RafatIbrahim">
-              GitHub <span className="action-icon" aria-hidden="true">↗</span>
-            </a>
-          </div>
         </div>
         <div className="contact-details">
           <dl>

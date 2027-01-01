@@ -24,4 +24,6 @@ yarn-error.log*
 
 #local
 /assets/
+/src/assets/images/airbnb/portfolio-export/
+/src/assets/images/airbnb/Filetree.md
 /awesome-codex-skills/

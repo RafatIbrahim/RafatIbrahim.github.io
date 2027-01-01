@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Rafat Ibrahim | Shopware 6 Entwickler für E-Commerce",
-    "description": "Full-Stack-Entwickler für Shopware 6 und E-Commerce. Erfahrung mit Plugin-Entwicklung, Schnittstellen und Shopware-Upgrades. Offen für einen Minijob."
+    "title": "Rafat Ibrahim | Software Developer",
+    "description": "Softwareentwicklung für Unternehmen mit individuellen Webanwendungen, Shopware 6 und E-Commerce, API-Anbindungen und KI-Integration zur Prozessautomatisierung."
   },
   "nav": {
     "experience": "Berufserfahrung",
@@ -19,9 +19,10 @@
   "main": {
     "name": "Rafat Ibrahim",
     "role": "Full-Stack-Softwareentwickler",
-    "specialization": "Shopware 6 & E-Commerce",
+    "specialization": "SOFTWARE DEVELOPER & E-COMMERCE",
     "degree": "B.Sc. Informatik",
-    "availability": "Ich arbeite in Vollzeit als Softwareentwickler und bin offen für einen zusätzlichen Minijob in Deutschland.",
+    "intro": "Individuelle Softwarelösungen, moderne Webanwendungen und intelligente KI-Integrationen – abgestimmt auf Ihre Geschäftsprozesse und bestehende Systemlandschaft.",
+    "getInTouch": "Kontakt aufnehmen",
     "viewProjects": "Projekte ansehen"
   },
   "expertise": {
@@ -29,15 +30,15 @@
     "areas": {
       "shopware": {
         "title": "Shopware & E-Commerce",
-        "description": "Ich entwickle Shopware-6-Plugins mit Symfony und Twig, binde E-Commerce-Systeme an, betreue und aktualisiere bestehende Installationen und untersuche Performance-Probleme."
+        "description": "Individuelle Shopware-6-Plugins, Schnittstellen und maßgeschneiderte Erweiterungen für Ihren Onlineshop. Von der Automatisierung bestehender Geschäftsprozesse über Systemmigrationen bis hin zur Performanceoptimierung."
       },
-      "backend": {
-        "title": "Backend & Architektur",
-        "description": "Ich entwickle REST-APIs mit PHP und Node.js und entwerfe relationale Datenbanken mit SQL und Prisma."
+      "software": {
+        "title": "Individuelle Software & Webanwendungen",
+        "description": "Maßgeschneiderte Softwarelösungen für Ihre betrieblichen Anforderungen – von internen Verwaltungssystemen und interaktiven Dashboards bis hin zu vollständigen Webanwendungen mit durchdachter Datenbankarchitektur und nahtloser API-Integration."
       },
-      "frontend": {
-        "title": "Frontend-Entwicklung",
-        "description": "Ich entwickle responsive Benutzeroberflächen mit React, TypeScript und JavaScript."
+      "ai": {
+        "title": "KI-Integration & Automatisierung",
+        "description": "Integration künstlicher Intelligenz in bestehende Anwendungen und Geschäftsprozesse. Individuelle KI-Agenten, wiederverwendbare Skills und automatisierte Workflows unterstützen die Verarbeitung von Daten, die Analyse von Dokumenten und die Automatisierung wiederkehrender Aufgaben."
       }
     }
   },
@@ -84,8 +85,20 @@
     ]
   },
   "projects": {
+    "gallery": {
+      "previous": "Vorheriger Screenshot",
+      "next": "Nächster Screenshot",
+      "expand": "Vergrößern",
+      "close": "Schließen",
+      "desktop": "Laptop",
+      "mobile": "Smartphone"
+    },
     "title": "Projekte",
+    "confidentiality": "Aus Vertraulichkeitsgründen sind Quellcode und Originalansichten nicht öffentlich zugänglich.",
     "fields": {
+      "verification": "Tests und Bereitstellung",
+      "objective": "Geschäftsziel",
+      "implementation": "Technische Umsetzung",
       "problem": "Geschäftliche Ausgangslage",
       "solution": "Lösung",
       "contribution": "Mein Beitrag",
@@ -103,10 +116,43 @@
         "title": "Berufliche Erfahrung",
         "items": [
           {
+            "id": "smart-reorder",
+            "title": "Shopware 6 – Smart Reorder Plugin",
+            "confidential": true,
+            "objective": "Nachbestellungen durch persönliche Empfehlungen für kürzlich oder häufig gekaufte Produkte erleichtern.",
+            "contribution": "Eigenständig entwickelt im Rahmen meiner beruflichen Tätigkeit. Ich habe das individuelle Plugin in das bestehende CMS und den Warenkorb von Shopware integriert.",
+            "implementation": "Wiederverwendbare CMS-Elemente und konfigurierbare Blöcke zeigen Produkte aus der Kaufhistorie als Listen oder Slider. Artikel lassen sich direkt in den Warenkorb legen. Administration und responsive Storefront unterstützen mehrere Sprachen.",
+            "stack": "Shopware 6, PHP, Symfony, Twig, JavaScript, SCSS"
+          },
+          {
             "id": "shopware-production",
             "title": "Shopware-6-Entwicklung im Produktivbetrieb",
             "contribution": "Ich habe an individuellen Shopware-6-Plugins, Checkout-Anpassungen, dem Upgrade von Shopware 6.6 auf 6.7 und der Synchronisation von Produkt- und Kundendaten mitgewirkt.",
             "stack": "Shopware 6, PHP, Symfony, Twig"
+          },
+          {
+            "id": "product-data-validation",
+            "title": "Plattform zur Validierung und Überwachung von Produktdaten",
+            "confidential": true,
+            "objective": "Produktdaten zentral prüfen, fehlende oder widersprüchliche Angaben erkennen und die Datenqualität laufend überwachen.",
+            "contribution": "Ich habe die interne Full-Stack-Anwendung eigenständig konzipiert und entwickelt. Sie automatisiert die Prüfung, unterscheidet Fehler von Warnungen und bereitet Verpackungsdaten für Berichte auf.",
+            "implementation": "Ich habe Frontend, Backend und Datenbank getrennt und REST-APIs für Produktsuche, Sammelprüfungen, Monitoring, Import und Export entwickelt. Controller verarbeiten Anfragen, Services führen die Geschäftslogik aus und Repositories kapseln den Datenzugriff.",
+            "stack": "React, TypeScript, Tailwind CSS, Node.js, Express, Prisma, MariaDB, REST APIs"
+          },
+          {
+            "id": "accounting-solutions",
+            "title": "Accounting Solutions",
+            "summary": "Für eine ägyptische Steuer- und Buchhaltungskanzlei habe ich eine responsive Website auf Englisch und Arabisch entwickelt. Das Layout folgt der jeweiligen Leserichtung.",
+            "functionality": "Der Gehaltsrechner ermittelt Brutto- und Nettogehalt unter Berücksichtigung von Steuern und Sozialabgaben. Beratungsanfragen sind per Formular oder WhatsApp möglich.",
+            "architecture": "Next.js stellt Leistungsseiten und Markdown-Artikel in beiden Sprachen bereit. Kanonische URLs und strukturierte Daten unterstützen die Suchmaschinenoptimierung.",
+            "website": "https://accountingsolutions-eg.com/en/",
+            "screens": [
+              ["Startseite"],
+              ["Gehaltsrechner"],
+              ["Leistungen", "Buchhaltung"],
+              ["Artikel zur Mehrwertsteuer", "Beratungsformular"],
+              ["Dateistruktur"]
+            ]
           }
         ]
       },
@@ -115,38 +161,42 @@
         "items": [
           {
             "id": "airbnb-management",
-            "title": "Airbnb-Verwaltungsanwendung",
-            "summary": "Eine persönliche Full-Stack-Anwendung zur Verwaltung von Unterkünften und zur Automatisierung von Geschäftsprozessen.",
-            "stack": "React, TypeScript, PHP, SQL",
-            "status": "In aktiver Entwicklung",
-            "architecture": "Frontend mit React und TypeScript, Backend mit PHP und eine SQL-Datenbank.",
-            "implemented": "Sitzungsbasierte Anmeldung und die Funktion „Angemeldet bleiben“ wurden bereits implementiert und getestet."
-          },
-          {
-            "id": "personal-shopware-plugin",
-            "title": "Eigenes Shopware-Plugin",
-            "status": "In Entwicklung"
+            "title": "Immobilienverwaltungssystem",
+            "status": "In Entwicklung · Private Anwendung",
+            "summary": "Ich entwickle eigenständig eine Full-Stack-Anwendung für die Kurzzeitvermietung. Sie erfasst die Buchungshistorie der Gäste und berechnet Einnahmen, Ausgaben und tägliche Kontostände in USD und EGP automatisch.",
+            "challenge": "Um Gästewechsel am selben Tag abzubilden, teile ich Kalendertage in zwei Hälften. Überschneidende Aufenthalte erscheinen in getrennten Zeilen.",
+            "architecture": "Das Frontend mit React und TypeScript nutzt eine von mir entwickelte JSON-API in PHP. Repositories verknüpfen Gäste, Unterkünfte und Buchungen in einer MySQL-kompatiblen Datenbank. PHP erneuert beim Login die Sitzungs-ID und speichert dauerhafte Anmeldetoken nur als Hashwerte.",
+            "verification": "Anmeldung, Berichte und Abmeldung habe ich lokal mit Playwright geprüft. Der GitHub-Actions-Workflow definiert PHP-Prüfungen, Frontend-Build und Deployment.",
+            "screens": [
+              ["Finanzübersicht", "Mobile Navigation"],
+              ["Buchungskalender"],
+              ["Jährliche Einnahmen und Ausgaben", "Jahresvergleich"],
+              ["Ausgaben nach Kategorien"],
+              ["Kontostände auf Arabisch"]
+            ]
           }
         ]
       }
     },
     "links": {
+      "live": "Website besuchen",
       "repository": "Repository",
       "demo": "Live-Demo"
     }
   },
   "contact": {
     "title": "Kontakt",
-    "intro": "Ich lebe in Gießen, arbeite in Vollzeit und suche einen zusätzlichen Minijob in der Shopware-Entwicklung, in der Full-Stack-Entwicklung oder im E-Commerce. Ich übernehme eigenständig klar umrissene Aufgaben in der Shopware-Plugin-Entwicklung, Fehleranalyse und -behebung, bei Updates und Kompatibilitätsanpassungen, in der Storefront, bei API-Anbindungen und in der E-Commerce-Automatisierung.",
+    "intro": "Sie möchten eine individuelle Software entwickeln lassen, Ihre bestehende Anwendung erweitern oder Geschäftsprozesse mit künstlicher Intelligenz automatisieren?",
+    "invitation": "Lassen Sie uns über Ihre Anforderungen sprechen und gemeinsam die passende technische Lösung finden.",
     "email": "E-Mail",
     "phone": "Telefon",
     "location": "Ort",
     "languages": "Sprachen",
     "locationValue": "Gießen, Deutschland",
     "languagePriority": [
+      "Arabisch",
       "Deutsch",
-      "Englisch",
-      "Arabisch"
+      "Englisch"
     ],
     "languageItems": [
       {
@@ -178,9 +228,5 @@
   "footer": {
     "text": "Rafat Ibrahim · Full-Stack-Softwareentwickler",
     "backToTop": "Nach oben"
-  },
-  "cv": {
-    "download": "Lebenslauf herunterladen",
-    "request": "Lebenslauf anfragen"
   }
 }

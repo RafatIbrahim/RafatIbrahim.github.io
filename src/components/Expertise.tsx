@@ -1,7 +1,7 @@
 import React from "react";
 import { useTranslation } from "../i18n/TranslationProvider";
 
-const areas = ['shopware', 'backend', 'frontend'];
+const areas = ['shopware', 'software', 'ai'];
 
 function Expertise() {
   const { t } = useTranslation();
