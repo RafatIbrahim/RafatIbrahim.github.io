@@ -1,7 +1,7 @@
 import React from 'react';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import App from './App';
-import { translations } from './i18n/TranslationProvider';
+import { localeFromPath, translations } from './i18n/TranslationProvider';
 
 test.each(['en', 'de', 'ar'] as const)('keeps professional case studies confidential in %s', locale => {
   const { container } = render(<App initialLocale={locale} />);
@@ -43,6 +43,13 @@ test('shows the portfolio navigation and localizes the service actions', () => {
   render(<App />);
 
   const navigation = within(document.getElementById('navigation') as HTMLElement);
+  expect(localeFromPath('/')).toBe('de');
+  expect(localeFromPath('/de/')).toBe('de');
+  expect(localeFromPath('/en/')).toBe('en');
+  expect(localeFromPath('/ar/')).toBe('ar');
+  expect(navigation.getByRole('combobox')).toHaveValue('de');
+  fireEvent.change(navigation.getByRole('combobox'), { target: { value: 'en' } });
+  expect(window.location.pathname).toBe('/en/');
   expect(navigation.getAllByRole('link').map((link) => link.textContent)).toEqual([
     'Experience', 'Projects', 'Expertise', 'Contact',
   ]);
@@ -57,6 +64,7 @@ test('shows the portfolio navigation and localizes the service actions', () => {
   ]);
 
   fireEvent.change(navigation.getByRole('combobox'), { target: { value: 'de' } });
+  expect(window.location.pathname).toBe('/');
   expect(navigation.getAllByRole('link').map((link) => link.textContent)).toEqual([
     'Berufserfahrung', 'Projekte', 'Fachgebiete', 'Kontakt',
   ]);

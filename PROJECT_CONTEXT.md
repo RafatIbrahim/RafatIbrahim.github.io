@@ -12,7 +12,7 @@ Keep this file under 100 lines. Update it only when relevant architectural infor
 
 ## Conventions
 
-- `src/i18n/TranslationProvider.tsx` handles locale, direction and metadata. Keep keys aligned in `src/i18n/translations/{en,de,ar}.json`. Routes are `/`, `/de/` and `/ar/`. Arabic uses RTL.
+- `src/i18n/TranslationProvider.tsx` handles locale, direction and metadata. Keep keys aligned in `src/i18n/translations/{en,de,ar}.json`. German uses `/` with `/de/` retained as an alias. English uses `/en/` and Arabic uses `/ar/` with RTL.
 - Preserve dark and light themes, responsive layouts, accessible labels and reduced-motion behavior.
 - `Project.tsx` renders professional and personal groups from translations. Keep project IDs stable across locales for anchors and visual mappings.
 - `CaseStudy.tsx` renders individual entries. `ProjectSymbol.tsx` supplies illustrations. `DeviceGallery.tsx` maps IDs to desktop and optional mobile images under `public/projects/`.

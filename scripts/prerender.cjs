@@ -96,13 +96,17 @@ try {
     ];
     const app = renderToString(React.createElement(App, { initialLocale: locale }));
     const html = template
-      .replace('<html lang="en" dir="ltr">', `<html lang="${locale}" dir="${locale === 'ar' ? 'rtl' : 'ltr'}">`)
+      .replace('<html lang="de" dir="ltr">', `<html lang="${locale}" dir="${locale === 'ar' ? 'rtl' : 'ltr'}">`)
       .replace(metadataSlot, () => metadata.join('\n'))
       .replace(appSlot, () => `<div id="root" data-prerendered>${app}</div>`);
     const folder = path.join(output, '.' + localePaths[locale]);
     fs.mkdirSync(folder, { recursive: true });
     fs.writeFileSync(path.join(folder, 'index.html'), html);
   }
+
+  // Preserve existing German bookmarks with the root URL as their canonical page.
+  fs.mkdirSync(path.join(output, 'de'), { recursive: true });
+  fs.copyFileSync(path.join(output, 'index.html'), path.join(output, 'de/index.html'));
 
   const urls = locales.map((locale) => `  <url><loc>${siteUrl + localePaths[locale]}</loc></url>`);
   fs.writeFileSync(path.join(output, 'sitemap.xml'), [

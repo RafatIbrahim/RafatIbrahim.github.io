@@ -5,13 +5,13 @@ import ar from "./translations/ar.json";
 
 export type Locale = "en" | "de" | "ar";
 
-export const localePaths: Record<Locale, string> = { en: "/", de: "/de/", ar: "/ar/" };
+export const localePaths: Record<Locale, string> = { de: "/", en: "/en/", ar: "/ar/" };
 export const siteUrl = "https://rafatibrahim.github.io";
 export const translations = { en, de, ar };
 
 export function localeFromPath(pathname: string): Locale {
   const language = pathname.split("/")[1];
-  return language === "de" || language === "ar" ? language : "en";
+  return language === "en" || language === "ar" ? language : "de";
 }
 
 type TranslationContextValue = {

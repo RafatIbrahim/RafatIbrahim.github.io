@@ -35,7 +35,7 @@ function AppContent() {
     );
 }
 
-function App({ initialLocale = "en" }: { initialLocale?: Locale }) {
+function App({ initialLocale = "de" }: { initialLocale?: Locale }) {
   return (
     <TranslationProvider initialLocale={initialLocale}>
       <AppContent />

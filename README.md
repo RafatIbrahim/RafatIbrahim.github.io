@@ -12,7 +12,7 @@ CI=true npm test -- --watchAll=false --runInBand
 CI=true npm run build
 ```
 
-Serve `build/` with a static server to check English (`/`), German (`/de/`),
+Serve `build/` with a static server to check German (`/` and `/de/`), English (`/en/`),
 Arabic (`/ar/`), and the email links for CV requests. Local documents and drafts
 belong under the Git-ignored root `assets/` directory.
 
@@ -26,5 +26,5 @@ belong under the Git-ignored root `assets/` directory.
 3. Open **Actions → Deploy portfolio to GitHub Pages → Run workflow**, select
    `master`, and run it. The workflow tests and builds the site, verifies that
    private files are absent, and publishes only `build/`.
-4. Check the live homepage, `/de/`, `/ar/`, `/sitemap.xml`, and the CV email
+4. Check the live homepage, `/en/`, `/de/`, `/ar/`, `/sitemap.xml`, and the CV email
    links after the workflow succeeds.
