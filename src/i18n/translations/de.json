@@ -1,7 +1,8 @@
 {
   "meta": {
-    "title": "Rafat Ibrahim | Software Developer",
-    "description": "Softwareentwicklung für Unternehmen mit individuellen Webanwendungen, Shopware 6 und E-Commerce, API-Anbindungen und KI-Integration zur Prozessautomatisierung."
+    "title": "Rafat Ibrahim | Softwareentwickler in Gießen · Shopware & Web",
+    "description": "Individuelle Softwareentwicklung und Webentwicklung für Unternehmen in Deutschland. Rafat Ibrahim aus Gießen verbindet Shopware 6, REST-APIs und KI-Integration.",
+    "imageAlt": "Rafat Ibrahim – Softwareentwicklung und E-Commerce"
   },
   "nav": {
     "experience": "Berufserfahrung",
@@ -14,14 +15,16 @@
     "darkMode": "Dunklen Modus aktivieren",
     "closeMenu": "Menü schließen",
     "navigation": "Hauptnavigation",
-    "skipToContent": "Zum Hauptinhalt"
+    "skipToContent": "Zum Hauptinhalt",
+    "faq": "FAQ"
   },
   "main": {
+    "portraitAlt": "Porträt von Rafat Ibrahim",
     "name": "Rafat Ibrahim",
     "role": "Full-Stack-Softwareentwickler",
     "specialization": "SOFTWARE DEVELOPER & E-COMMERCE",
     "degree": "B.Sc. Informatik",
-    "intro": "Individuelle Softwarelösungen, moderne Webanwendungen und intelligente KI-Integrationen – abgestimmt auf Ihre Geschäftsprozesse und bestehende Systemlandschaft.",
+    "intro": "Als Full-Stack- und Shopware-Entwickler in Gießen verbinde ich Onlineshops mit Ihren Systemen und automatisiere Abläufe wie Bestellungen und Datenprüfungen.",
     "getInTouch": "Kontakt aufnehmen",
     "viewProjects": "Projekte ansehen"
   },
@@ -30,15 +33,15 @@
     "areas": {
       "shopware": {
         "title": "Shopware & E-Commerce",
-        "description": "Individuelle Shopware-6-Plugins, Schnittstellen und maßgeschneiderte Erweiterungen für Ihren Onlineshop. Von der Automatisierung bestehender Geschäftsprozesse über Systemmigrationen bis hin zur Performanceoptimierung."
+        "description": "Individuelle Plugins und Checkout-Anpassungen für Shopware 6. Ich binde Warenwirtschaftssysteme an, migriere Shops und übernehme Wartung und Performanceoptimierung."
       },
       "software": {
         "title": "Individuelle Software & Webanwendungen",
-        "description": "Maßgeschneiderte Softwarelösungen für Ihre betrieblichen Anforderungen – von internen Verwaltungssystemen und interaktiven Dashboards bis hin zu vollständigen Webanwendungen mit durchdachter Datenbankarchitektur und nahtloser API-Integration."
+        "description": "Verwaltungssoftware und Dashboards bündeln Daten aus Ihren Systemen. REST-APIs verbinden Anwendungen, Prüfregeln erkennen fehlende Angaben. Dazu kommen responsive Unternehmenswebsites."
       },
       "ai": {
         "title": "KI-Integration & Automatisierung",
-        "description": "Integration künstlicher Intelligenz in bestehende Anwendungen und Geschäftsprozesse. Individuelle KI-Agenten, wiederverwendbare Skills und automatisierte Workflows unterstützen die Verarbeitung von Daten, die Analyse von Dokumenten und die Automatisierung wiederkehrender Aufgaben."
+        "description": "Für die Prozessautomatisierung integriere ich KI-Agenten in bestehende Anwendungen. Wiederverwendbare Skills und Workflows können Dokumente auslesen und Daten zur Prüfung bereitstellen."
       }
     }
   },
@@ -57,11 +60,8 @@
         "title": "Praktikum – Webentwicklung",
         "subtitle": "INTOS ELECTRONIC AG, Gießen",
         "responsibilities": [
-          "Einarbeitung in React und bestehende Fullstack-Anwendungen.",
-          "Mitarbeit an der Weiterentwicklung des ICC-Systems, einer kundenorientierten Plattform zur Bereitstellung von Produktdaten und Informationen.",
-          "Entwicklung und Optimierung von Frontend-Komponenten mit HTML, CSS und JavaScript sowie Anbindung bestehender Schnittstellen.",
-          "Mitarbeit an Feature-Implementierungen und Fehlerbehebungen im Ticketsystem.",
-          "Mitarbeit im Shopware-Umfeld und Einarbeitung in die Systemstruktur und Entwicklungsprozesse."
+          "Frontend-Komponenten und Schnittstellen für eine Produktdatenplattform weiterentwickelt.",
+          "Fehler behoben und mich in Shopware eingearbeitet."
         ]
       },
       {
@@ -76,12 +76,10 @@
     "education": "Ausbildung",
     "stack": "Shopware 6, PHP, Symfony, Twig",
     "responsibilities": [
-      "Entwicklung individueller Shopware-6-Plugins und Erweiterung bestehender E-Commerce-Funktionalitäten.",
-      "Umsetzung von Systemintegrationen, Datenmigrationen und Shopware-Versionsupgrades.",
-      "Entwicklung neuer Features, Fehleranalyse und Optimierung geschäftsrelevanter E-Mail-Prozesse.",
-      "Refactoring, Testing und kontinuierliche Verbesserung bestehender Softwarelösungen.",
-      "Übernahme der Projektverantwortung für das ICC-System sowie Tätigkeit als technischer Ansprechpartner.",
-      "Eigenständige Konzeption und Entwicklung einer internen Anwendung zur Validierung, Überprüfung und Sicherstellung der Integrität von Artikelstammdaten."
+      "Shopware-6-Plugins entwickeln und den Checkout anpassen.",
+      "Beim Upgrade von Shopware 6.6 auf 6.7 mitwirken, Daten migrieren sowie Produkt- und Kundendaten synchronisieren.",
+      "Die Produktdatenplattform technisch verantworten, E-Mail-Abläufe verbessern und Änderungen testen.",
+      "Eine interne Anwendung zur Prüfung von Artikelstammdaten eigenständig konzipieren und entwickeln."
     ]
   },
   "projects": {
@@ -111,83 +109,94 @@
       "implemented": "Umgesetzt",
       "planned": "Geplant"
     },
-    "groups": {
-      "professional": {
-        "title": "Berufliche Erfahrung",
-        "items": [
-          {
-            "id": "smart-reorder",
-            "title": "Shopware 6 – Smart Reorder Plugin",
-            "confidential": true,
-            "objective": "Nachbestellungen durch persönliche Empfehlungen für kürzlich oder häufig gekaufte Produkte erleichtern.",
-            "contribution": "Eigenständig entwickelt im Rahmen meiner beruflichen Tätigkeit. Ich habe das individuelle Plugin in das bestehende CMS und den Warenkorb von Shopware integriert.",
-            "implementation": "Wiederverwendbare CMS-Elemente und konfigurierbare Blöcke zeigen Produkte aus der Kaufhistorie als Listen oder Slider. Artikel lassen sich direkt in den Warenkorb legen. Administration und responsive Storefront unterstützen mehrere Sprachen.",
-            "stack": "Shopware 6, PHP, Symfony, Twig, JavaScript, SCSS"
-          },
-          {
-            "id": "shopware-production",
-            "title": "Shopware-6-Entwicklung im Produktivbetrieb",
-            "contribution": "Ich habe an individuellen Shopware-6-Plugins, Checkout-Anpassungen, dem Upgrade von Shopware 6.6 auf 6.7 und der Synchronisation von Produkt- und Kundendaten mitgewirkt.",
-            "stack": "Shopware 6, PHP, Symfony, Twig"
-          },
-          {
-            "id": "product-data-validation",
-            "title": "Plattform zur Validierung und Überwachung von Produktdaten",
-            "confidential": true,
-            "objective": "Produktdaten zentral prüfen, fehlende oder widersprüchliche Angaben erkennen und die Datenqualität laufend überwachen.",
-            "contribution": "Ich habe die interne Full-Stack-Anwendung eigenständig konzipiert und entwickelt. Sie automatisiert die Prüfung, unterscheidet Fehler von Warnungen und bereitet Verpackungsdaten für Berichte auf.",
-            "implementation": "Ich habe Frontend, Backend und Datenbank getrennt und REST-APIs für Produktsuche, Sammelprüfungen, Monitoring, Import und Export entwickelt. Controller verarbeiten Anfragen, Services führen die Geschäftslogik aus und Repositories kapseln den Datenzugriff.",
-            "stack": "React, TypeScript, Tailwind CSS, Node.js, Express, Prisma, MariaDB, REST APIs"
-          },
-          {
-            "id": "accounting-solutions",
-            "title": "Accounting Solutions",
-            "summary": "Für eine ägyptische Steuer- und Buchhaltungskanzlei habe ich eine responsive Website auf Englisch und Arabisch entwickelt. Das Layout folgt der jeweiligen Leserichtung.",
-            "functionality": "Der Gehaltsrechner ermittelt Brutto- und Nettogehalt unter Berücksichtigung von Steuern und Sozialabgaben. Beratungsanfragen sind per Formular oder WhatsApp möglich.",
-            "architecture": "Next.js stellt Leistungsseiten und Markdown-Artikel in beiden Sprachen bereit. Kanonische URLs und strukturierte Daten unterstützen die Suchmaschinenoptimierung.",
-            "website": "https://accountingsolutions-eg.com/en/",
-            "screens": [
-              ["Startseite"],
-              ["Gehaltsrechner"],
-              ["Leistungen", "Buchhaltung"],
-              ["Artikel zur Mehrwertsteuer", "Beratungsformular"],
-              ["Dateistruktur"]
-            ]
-          }
-        ]
-      },
-      "personal": {
-        "title": "Persönliche Projekte",
-        "items": [
-          {
-            "id": "airbnb-management",
-            "title": "Immobilienverwaltungssystem",
-            "status": "In Entwicklung · Private Anwendung",
-            "summary": "Ich entwickle eigenständig eine Full-Stack-Anwendung für die Kurzzeitvermietung. Sie erfasst die Buchungshistorie der Gäste und berechnet Einnahmen, Ausgaben und tägliche Kontostände in USD und EGP automatisch.",
-            "challenge": "Um Gästewechsel am selben Tag abzubilden, teile ich Kalendertage in zwei Hälften. Überschneidende Aufenthalte erscheinen in getrennten Zeilen.",
-            "architecture": "Das Frontend mit React und TypeScript nutzt eine von mir entwickelte JSON-API in PHP. Repositories verknüpfen Gäste, Unterkünfte und Buchungen in einer MySQL-kompatiblen Datenbank. PHP erneuert beim Login die Sitzungs-ID und speichert dauerhafte Anmeldetoken nur als Hashwerte.",
-            "verification": "Anmeldung, Berichte und Abmeldung habe ich lokal mit Playwright geprüft. Der GitHub-Actions-Workflow definiert PHP-Prüfungen, Frontend-Build und Deployment.",
-            "screens": [
-              ["Finanzübersicht", "Mobile Navigation"],
-              ["Buchungskalender"],
-              ["Jährliche Einnahmen und Ausgaben", "Jahresvergleich"],
-              ["Ausgaben nach Kategorien"],
-              ["Kontostände auf Arabisch"]
-            ]
-          }
-        ]
-      }
-    },
     "links": {
       "live": "Website besuchen",
       "repository": "Repository",
       "demo": "Live-Demo"
-    }
+    },
+    "items": [
+      {
+        "id": "accounting-solutions",
+        "title": "Accounting Solutions",
+        "summary": "Für eine ägyptische Steuerkanzlei entwickelte ich eine responsive Website auf Arabisch und Englisch mit Gehaltsrechner und Beratungsanfragen per Formular oder WhatsApp.",
+        "functionality": "Der Rechner berücksichtigt Steuern und Sozialversicherung in beiden Richtungen zwischen Brutto und Netto.",
+        "architecture": "Next.js liefert Leistungsseiten und Markdown-Artikel in beiden Leserichtungen aus. Kanonische URLs und strukturierte Daten unterstützen Suchmaschinen.",
+        "website": "https://accountingsolutions-eg.com/en/",
+        "screens": [
+          [
+            "Startseite"
+          ],
+          [
+            "Gehaltsrechner"
+          ],
+          [
+            "Leistungen",
+            "Buchhaltung"
+          ],
+          [
+            "Artikel zur Mehrwertsteuer",
+            "Beratungsformular"
+          ],
+          [
+            "Dateistruktur"
+          ]
+        ]
+      },
+      {
+        "id": "airbnb-management",
+        "title": "Immobilienverwaltungssystem",
+        "status": "In Entwicklung · Private Anwendung",
+        "summary": "Für Kurzzeitvermietungen habe ich eigenständig eine Full-Stack-Anwendung entwickelt. Sie verwaltet Buchungen und Gäste und berechnet Einnahmen, Ausgaben und Tagessalden in USD und EGP.",
+        "challenge": "Halbtagesraster und getrennte Kalenderzeilen zeigen Gästewechsel am selben Tag und Überschneidungen.",
+        "architecture": "React und TypeScript greifen über eine PHP-JSON-API auf eine MySQL-kompatible Datenbank zu. Beim Login wechselt die Sitzungs-ID. Dauerhafte Anmeldetokens werden nur als Hash gespeichert.",
+        "verification": "Login, Berichte und Logout lokal mit Playwright geprüft. Der GitHub-Actions-Workflow definiert PHP-Prüfungen, Frontend-Build und Deployment.",
+        "screens": [
+          [
+            "Finanzübersicht",
+            "Mobile Navigation"
+          ],
+          [
+            "Buchungskalender"
+          ],
+          [
+            "Jährliche Einnahmen und Ausgaben",
+            "Jahresvergleich"
+          ],
+          [
+            "Ausgaben nach Kategorien"
+          ],
+          [
+            "Kontostände auf Arabisch"
+          ]
+        ]
+      },
+      {
+        "id": "smart-reorder",
+        "title": "Shopware 6 – Smart Reorder Plugin",
+        "confidential": true,
+        "objective": "Wiederbestellungen anhand der Kaufhistorie vereinfachen.",
+        "contribution": "Wiederverwendbare CMS-Elemente und konfigurierbare Blöcke in Shopware integriert.",
+        "implementation": "Produktlisten und Slider in der responsiven Storefront. Administration und Shop sind mehrsprachig.",
+        "stack": "Shopware 6, PHP, Symfony, Twig, JavaScript, SCSS",
+        "summary": "Im Rahmen meiner Anstellung habe ich das Plugin eigenständig entwickelt. Kunden können zuletzt oder häufig gekaufte Artikel direkt in den Warenkorb legen."
+      },
+      {
+        "id": "product-data-validation",
+        "title": "Plattform zur Validierung und Überwachung von Produktdaten",
+        "confidential": true,
+        "objective": "Datenqualität zentral überwachen und Verpackungsdaten auswerten.",
+        "contribution": "Suche, Sammelprüfung, Import, Export und Berichte umgesetzt.",
+        "implementation": "Getrennte Oberfläche, REST-API und Datenbank. Controller verarbeiten Anfragen, Services prüfen Regeln und Repositories kapseln Datenzugriffe.",
+        "stack": "React, TypeScript, Tailwind CSS, Node.js, Express, Prisma, MariaDB, REST APIs",
+        "summary": "Ich habe eine interne Anwendung konzipiert und eigenständig umgesetzt, die fehlende oder widersprüchliche Produktdaten erkennt und als Fehler oder Warnung einstuft."
+      }
+    ],
+    "details": "Technische Details"
   },
   "contact": {
     "title": "Kontakt",
-    "intro": "Sie möchten eine individuelle Software entwickeln lassen, Ihre bestehende Anwendung erweitern oder Geschäftsprozesse mit künstlicher Intelligenz automatisieren?",
-    "invitation": "Lassen Sie uns über Ihre Anforderungen sprechen und gemeinsam die passende technische Lösung finden.",
+    "intro": "Welchen Ablauf möchten Sie vereinfachen?",
+    "invitation": "Schreiben Sie mir kurz, was heute Zeit kostet und welche Systeme Sie nutzen.",
     "email": "E-Mail",
     "phone": "Telefon",
     "location": "Ort",
@@ -216,5 +225,34 @@
   "footer": {
     "text": "Rafat Ibrahim · Full-Stack-Softwareentwickler",
     "backToTop": "Nach oben"
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      [
+        "Welche Softwarelösungen bieten Sie an?",
+        "Ich entwickle Webanwendungen, interne Verwaltungssysteme, Shopware-Erweiterungen und Schnittstellen zwischen Ihren Systemen."
+      ],
+      [
+        "Können bestehende Anwendungen erweitert werden?",
+        "Ja. Ich prüfe Architektur und Schnittstellen und kläre, wie sich die gewünschte Funktion in den bestehenden Betrieb einfügt."
+      ],
+      [
+        "Entwickeln Sie individuelle Shopware-Plugins?",
+        "Ja, etwa für eigene Checkout-Schritte, Produktempfehlungen oder den Datenaustausch mit Ihrer Warenwirtschaft."
+      ],
+      [
+        "Wie lässt sich KI in bestehende Prozesse integrieren?",
+        "Ein Agent kann beispielsweise Rechnungsdaten auslesen und zur Freigabe vorlegen. Wir legen fest, welche Daten er nutzen darf und wer das Ergebnis prüft."
+      ],
+      [
+        "Wie läuft eine Zusammenarbeit ab?",
+        "Nach einem Erstgespräch analysieren wir die Anforderungen. Ich setze die Lösung um, teste sie und übergebe sie nach gemeinsamer Prüfung."
+      ],
+      [
+        "Welche Informationen benötigen Sie für eine Projektanfrage?",
+        "Eine kurze Beschreibung des aktuellen Ablaufs, des Ziels und der beteiligten Systeme reicht für den Einstieg."
+      ]
+    ]
   }
 }

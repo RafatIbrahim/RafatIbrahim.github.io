@@ -31,7 +31,7 @@ export default function CaseStudy({ item }: { item: CaseStudyData }) {
   const { preview, repository, demo, website } = item;
   const slides = item.confidential ? [] : galleries[item.id]?.length ? galleries[item.id] :
     preview ? [{ desktop: preview.src, alt: preview.alt }] : [];
-  const hasSymbol = item.confidential || item.id === 'shopware-production';
+  const hasSymbol = item.confidential;
   const layout = item.confidential ? 'project with-visual confidential-project' : hasSymbol || slides.length ? 'project with-visual' : 'project';
 
   return (
@@ -44,21 +44,24 @@ export default function CaseStudy({ item }: { item: CaseStudyData }) {
         </figure>
       )}
       <div className="project-heading">
-        <h4>{item.title}</h4>
+        <h3>{item.title}</h3>
         {item.status && <p className="project-status">{item.status}</p>}
       </div>
       {(item.summary || details.length > 0 || preview || repository || demo || website) && (
         <div className="project-content">
           {item.summary && <p className="project-summary">{item.summary}</p>}
           {details.length > 0 && (
-            <dl>
-              {details.map((field) => (
-                <div key={field}>
-                  <dt>{t(`projects.fields.${field}`)}</dt>
-                  <dd>{field === 'stack' && item.confidential ? <bdi dir="ltr">{item[field]}</bdi> : item[field]}</dd>
-                </div>
-              ))}
-            </dl>
+            <details className="technical-details">
+              <summary>{t('projects.details')}</summary>
+              <dl>
+                {details.map((field) => (
+                  <div key={field}>
+                    <dt>{t(`projects.fields.${field}`)}</dt>
+                    <dd>{field === 'stack' && item.confidential ? <bdi dir="ltr">{item[field]}</bdi> : item[field]}</dd>
+                  </div>
+                ))}
+              </dl>
+            </details>
           )}
           {item.confidential && (
             <p className="confidentiality">
@@ -73,7 +76,7 @@ export default function CaseStudy({ item }: { item: CaseStudyData }) {
             <div className="project-links portfolio-actions">
               {website && (
                 <a className="portfolio-action portfolio-action-primary" href={website} target="_blank" rel="noopener noreferrer">
-                  {t('projects.links.live')} <span aria-hidden="true">↗</span>
+                  {t('projects.links.live')} <span className="action-icon" aria-hidden="true">↗</span>
                 </a>
               )}
               {repository && <a className="portfolio-action" href={repository}>{t('projects.links.repository')}</a>}

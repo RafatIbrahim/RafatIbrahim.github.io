@@ -1,7 +1,8 @@
 {
   "meta": {
-    "title": "Rafat Ibrahim | Software Developer",
-    "description": "Software development for businesses, from custom web applications and Shopware 6 e-commerce solutions to API integration and AI-powered process automation."
+    "title": "Rafat Ibrahim | Software Developer in Gießen · Shopware & Web",
+    "description": "Custom software and web development for businesses in Germany. Rafat Ibrahim builds Shopware 6 plugins, connects REST APIs and offers AI workflow automation.",
+    "imageAlt": "Rafat Ibrahim – software development and e-commerce"
   },
   "nav": {
     "experience": "Experience",
@@ -14,14 +15,16 @@
     "darkMode": "Switch to dark mode",
     "closeMenu": "Close menu",
     "navigation": "Main navigation",
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "faq": "FAQ"
   },
   "main": {
+    "portraitAlt": "Portrait of Rafat Ibrahim",
     "name": "Rafat Ibrahim",
     "role": "Full-Stack Software Developer",
     "specialization": "SOFTWARE DEVELOPER & E-COMMERCE",
     "degree": "B.Sc. Computer Science",
-    "intro": "Custom software, modern web applications and AI integrations tailored to your business processes and the systems you already use.",
+    "intro": "I’m a full-stack and Shopware developer based in Gießen, Germany. I connect online stores to business systems and automate tasks like reordering and product data checks.",
     "getInTouch": "Get in touch",
     "viewProjects": "View Projects"
   },
@@ -30,15 +33,15 @@
     "areas": {
       "shopware": {
         "title": "Shopware & E-Commerce",
-        "description": "Custom Shopware 6 plugins, integrations and extensions for your online store. Services include automating business processes, migrating systems and improving store performance."
+        "description": "Custom Shopware 6 plugins, checkout changes and inventory integrations. I also migrate and maintain stores and tune their performance."
       },
       "software": {
         "title": "Custom Software & Web Applications",
-        "description": "Software tailored to your operations, from internal management systems and interactive dashboards to complete web applications with well-designed databases and integrated APIs."
+        "description": "Business applications and dashboards bring records together. REST APIs connect systems, validation catches missing data, and responsive websites serve customers on any device."
       },
       "ai": {
         "title": "AI Integration & Automation",
-        "description": "Bring AI into your existing applications and business processes. Custom AI agents, reusable skills and automated workflows can process data, analyze documents and handle repetitive tasks."
+        "description": "I can integrate AI agents into existing applications. Reusable skills and automated workflows can extract data from documents and route it for review."
       }
     }
   },
@@ -57,11 +60,8 @@
         "title": "Web Development Internship",
         "subtitle": "INTOS ELECTRONIC AG, Gießen",
         "responsibilities": [
-          "Got up to speed with React and existing full-stack applications.",
-          "Contributed to the development of ICC, a customer-facing platform for delivering product data and information.",
-          "Developed and improved frontend components with HTML, CSS, and JavaScript and connected them to existing APIs.",
-          "Contributed to feature development and bug fixes tracked in the ticketing system.",
-          "Contributed to Shopware work and learned the platform structure and development workflows."
+          "Worked on frontend components and API integrations for a product information platform.",
+          "Fixed bugs and learned the Shopware development workflow."
         ]
       },
       {
@@ -76,12 +76,10 @@
     "education": "Education",
     "stack": "Shopware 6, PHP, Symfony, Twig",
     "responsibilities": [
-      "Develop custom Shopware 6 plugins and extend existing e-commerce functionality.",
-      "Implement system integrations, data migrations, and Shopware version upgrades.",
-      "Develop new features, investigate bugs, and optimize email workflows that support business operations.",
-      "Refactor, test, and continuously improve existing software.",
-      "Take ownership of the ICC system and serve as its technical point of contact.",
-      "Independently design and develop an internal application to validate and review product master data and safeguard its integrity."
+      "Develop custom Shopware 6 plugins and adapt checkout flows.",
+      "Contribute to the Shopware 6.6 to 6.7 upgrade, migrate records and synchronize product and customer data.",
+      "Take technical responsibility for the product data platform, improve email workflows and test changes.",
+      "Independently design and build an internal product data validation tool."
     ]
   },
   "projects": {
@@ -111,83 +109,94 @@
       "implemented": "Implemented",
       "planned": "Planned"
     },
-    "groups": {
-      "professional": {
-        "title": "Professional experience",
-        "items": [
-          {
-            "id": "smart-reorder",
-            "title": "Shopware 6 – Smart Reorder Plugin",
-            "confidential": true,
-            "objective": "Make repeat orders easier by recommending products each customer bought recently or frequently.",
-            "contribution": "I independently developed a custom plugin as part of my employment and integrated it into Shopware’s existing CMS and shopping cart.",
-            "implementation": "I built reusable CMS elements and configurable blocks that display purchase history as product lists or sliders. Customers can add items directly to the cart. Both the administration and the responsive storefront support multiple languages.",
-            "stack": "Shopware 6, PHP, Symfony, Twig, JavaScript, SCSS"
-          },
-          {
-            "id": "shopware-production",
-            "title": "Shopware 6 development in production",
-            "contribution": "I contributed to custom Shopware 6 plugins, checkout customization, the Shopware 6.6 → 6.7 upgrade, and product and customer data synchronization.",
-            "stack": "Shopware 6, PHP, Symfony, Twig"
-          },
-          {
-            "id": "product-data-validation",
-            "title": "Product Data Validation & Monitoring Platform",
-            "confidential": true,
-            "objective": "Centralize product data checks, flag missing or inconsistent information, and monitor data quality over time.",
-            "contribution": "I independently designed and built this internal full-stack application to automate validation, classify errors and warnings, and process packaging data for reports.",
-            "implementation": "I separated the frontend, backend, and database. I built REST APIs for product search, bulk validation, monitoring, imports, and exports, with controllers handling requests, services applying business rules, and repositories managing data access.",
-            "stack": "React, TypeScript, Tailwind CSS, Node.js, Express, Prisma, MariaDB, REST APIs"
-          },
-          {
-            "id": "accounting-solutions",
-            "title": "Accounting Solutions",
-            "summary": "I built a responsive English and Arabic website for an Egyptian accounting firm, with left-to-right and right-to-left layouts.",
-            "functionality": "The salary calculator converts gross pay to net pay and back, factoring in tax and social insurance. Clients can request a consultation by form or WhatsApp.",
-            "architecture": "Next.js routes serve individual service pages and Markdown articles in both languages. Canonical URLs and structured data support SEO.",
-            "website": "https://accountingsolutions-eg.com/en/",
-            "screens": [
-              ["Homepage"],
-              ["Salary calculator"],
-              ["Services", "Accounting services"],
-              ["VAT article", "Consultation form"],
-              ["File tree"]
-            ]
-          }
-        ]
-      },
-      "personal": {
-        "title": "Personal projects",
-        "items": [
-          {
-            "id": "airbnb-management",
-            "title": "Property Management System",
-            "status": "In development · Private application",
-            "summary": "I independently built a full-stack application for short-term rentals. It tracks guest history and automates revenue, expense and daily balance calculations in USD and EGP.",
-            "challenge": "To show overlapping stays and same-day changeovers, I split bookings into half-day slots and placed overlapping stays on separate calendar rows.",
-            "architecture": "I built a React and TypeScript client and a PHP JSON API. Repositories link guests, properties and bookings in a MySQL-compatible database. PHP regenerates session IDs at sign-in and stores only hashes of persistent login tokens.",
-            "verification": "I checked sign-in, reporting and logout locally with Playwright. The GitHub Actions workflow defines PHP checks, the frontend build and deployment.",
-            "screens": [
-              ["Financial dashboard", "Mobile navigation"],
-              ["Reservation calendar"],
-              ["Revenue and expenses by year", "Annual comparison"],
-              ["Expense breakdown"],
-              ["Wallet balances in Arabic"]
-            ]
-          }
-        ]
-      }
-    },
     "links": {
       "live": "Live Website",
       "repository": "Repository",
       "demo": "Live demo"
-    }
+    },
+    "items": [
+      {
+        "id": "accounting-solutions",
+        "title": "Accounting Solutions",
+        "summary": "I built a responsive Arabic and English website for an Egyptian accounting firm. Visitors can calculate salaries and request advice by form or WhatsApp.",
+        "functionality": "The calculator converts between gross and net pay, including tax and social insurance.",
+        "architecture": "Next.js serves localized service pages and Markdown articles in both reading directions. Canonical URLs and structured data help search engines interpret pages.",
+        "website": "https://accountingsolutions-eg.com/en/",
+        "screens": [
+          [
+            "Homepage"
+          ],
+          [
+            "Salary calculator"
+          ],
+          [
+            "Services",
+            "Accounting services"
+          ],
+          [
+            "VAT article",
+            "Consultation form"
+          ],
+          [
+            "File tree"
+          ]
+        ]
+      },
+      {
+        "id": "airbnb-management",
+        "title": "Property Management System",
+        "status": "In development · Private application",
+        "summary": "I independently built a full-stack system for short-term rentals. It tracks bookings and guest history and calculates income, expenses and daily balances in USD and EGP.",
+        "challenge": "Half-day slots show same-day changeovers. Separate calendar rows keep overlapping bookings visible.",
+        "architecture": "A React and TypeScript client uses a PHP JSON API backed by a MySQL-compatible database. Sign-in rotates session IDs. Only hashes of persistent login tokens are stored.",
+        "verification": "I tested login, reports and logout locally with Playwright. GitHub Actions defines PHP checks, the frontend build and deployment.",
+        "screens": [
+          [
+            "Financial dashboard",
+            "Mobile navigation"
+          ],
+          [
+            "Reservation calendar"
+          ],
+          [
+            "Revenue and expenses by year",
+            "Annual comparison"
+          ],
+          [
+            "Expense breakdown"
+          ],
+          [
+            "Wallet balances in Arabic"
+          ]
+        ]
+      },
+      {
+        "id": "smart-reorder",
+        "title": "Shopware 6 – Smart Reorder Plugin",
+        "confidential": true,
+        "objective": "Personalize repeat orders using purchase history.",
+        "contribution": "Integrated reusable CMS elements and configurable blocks into Shopware.",
+        "implementation": "Product lists and sliders adapt to screen size. Both storefront and administration support multiple languages.",
+        "stack": "Shopware 6, PHP, Symfony, Twig, JavaScript, SCSS",
+        "summary": "I independently developed this plugin as part of my employment. Customers can add recent or frequent purchases directly to their Shopware cart."
+      },
+      {
+        "id": "product-data-validation",
+        "title": "Product Data Validation & Monitoring Platform",
+        "confidential": true,
+        "objective": "Monitor data quality centrally and report on packaging data.",
+        "contribution": "Implemented search, bulk checks, imports, exports and reporting.",
+        "implementation": "Separate frontend, REST API and database. Controllers handle requests, services apply rules and repositories manage data access.",
+        "stack": "React, TypeScript, Tailwind CSS, Node.js, Express, Prisma, MariaDB, REST APIs",
+        "summary": "I independently designed and built an internal application that flags missing or inconsistent product information as errors or warnings."
+      }
+    ],
+    "details": "Technical details"
   },
   "contact": {
     "title": "Contact",
-    "intro": "Do you need custom software, new features for an existing application or a way to automate business processes with AI?",
-    "invitation": "Let’s discuss your requirements and find the right technical solution together.",
+    "intro": "Which part of your workflow would you like to simplify?",
+    "invitation": "Email me a short description of what takes time today and which systems you use.",
     "email": "Email",
     "phone": "Phone",
     "location": "Location",
@@ -216,5 +225,34 @@
   "footer": {
     "text": "Rafat Ibrahim · Full-Stack Software Developer",
     "backToTop": "Back to top"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      [
+        "What software do you develop?",
+        "I build web applications, internal management tools, Shopware extensions and integrations between business systems."
+      ],
+      [
+        "Can you extend an existing application?",
+        "Yes. I review its architecture and interfaces to see how new features can fit into your current workflow."
+      ],
+      [
+        "Do you develop custom Shopware plugins?",
+        "Yes. Examples include checkout changes, product recommendations and integrations with inventory systems."
+      ],
+      [
+        "How could AI fit into our processes?",
+        "An agent could extract invoice data and send it for approval. We agree on what it may access and who reviews the results."
+      ],
+      [
+        "How does a project work?",
+        "We start with a conversation and define requirements. I implement and test the solution, then hand it over after a joint review."
+      ],
+      [
+        "What should I include in a project inquiry?",
+        "Describe the current process, the change you want and the systems involved. A few sentences are enough."
+      ]
+    ]
   }
 }

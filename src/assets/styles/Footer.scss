@@ -27,3 +27,10 @@
 .footer-layout .action-icon {
   font-size: 0.96rem;
 }
+
+.language-links {
+  display: flex;
+  gap: 1rem;
+
+  [aria-current] { color: var(--accent); }
+}

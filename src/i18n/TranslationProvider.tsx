@@ -9,6 +9,30 @@ export const localePaths: Record<Locale, string> = { de: "/", en: "/en/", ar: "/
 export const siteUrl = "https://rafatibrahim.github.io";
 export const translations = { en, de, ar };
 
+export function profileSchema(locale: Locale) {
+  const { main, expertise } = translations[locale];
+  const url = siteUrl + localePaths[locale];
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    url,
+    inLanguage: locale,
+    mainEntity: {
+      '@type': 'Person',
+      '@id': siteUrl + '/#rafat-ibrahim',
+      name: main.name,
+      jobTitle: main.role,
+      url,
+      sameAs: ['https://github.com/RafatIbrahim'],
+      knowsAbout: ['Shopware 6', 'PHP', 'Symfony', 'E-commerce', 'Full-stack development'],
+      makesOffer: Object.values(expertise.areas).map(area => ({
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: area.title, description: area.description },
+      })),
+    },
+  };
+}
+
 export function localeFromPath(pathname: string): Locale {
   const language = pathname.split("/")[1];
   return language === "en" || language === "ar" ? language : "de";
@@ -43,17 +67,21 @@ export function TranslationProvider({
   }, []);
 
   useEffect(() => {
-    const { title, description } = translations[locale].meta;
+    const { title, description, imageAlt } = translations[locale].meta;
     const canonical = siteUrl + localePaths[locale];
     document.documentElement.lang = locale;
     document.documentElement.dir = direction;
     document.title = title;
+    const profile = document.querySelector('script[type="application/ld+json"]');
+    if (profile) profile.textContent = JSON.stringify(profileSchema(locale));
     document.querySelector('link[rel="canonical"]')?.setAttribute("href", canonical);
     for (const [selector, content] of [
       ['name="description"', description],
       ['property="og:title"', title],
       ['property="og:description"', description],
       ['property="og:url"', canonical],
+      ['property="og:image:alt"', imageAlt],
+      ['name="twitter:image:alt"', imageAlt],
       ['name="twitter:title"', title],
       ['name="twitter:description"', description],
     ]) {

@@ -2,9 +2,10 @@ import React, { useEffect, useRef, useState } from "react";
 import { useTranslation } from "../i18n/TranslationProvider";
 
 const navItems = [
-  { label: 'nav.experience', href: '#history' },
   { label: 'nav.projects', href: '#projects' },
   { label: 'nav.expertise', href: '#expertise' },
+  { label: 'nav.experience', href: '#history' },
+  { label: 'nav.faq', href: '#faq' },
   { label: 'nav.contact', href: '#contact' },
 ];
 
@@ -12,6 +13,36 @@ function Navigation({ mode, modeChange }: { mode: 'dark' | 'light'; modeChange: 
   const { locale, setLocale, t } = useTranslation();
   const menu = useRef<HTMLDialogElement>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [currentSection, setCurrentSection] = useState('');
+  const [atEnd, setAtEnd] = useState(false);
+  const active = atEnd ? '#contact' : currentSection;
+
+  useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') return;
+    const sections = document.querySelectorAll('main > .site-section, #top');
+    // On tall screens the last section may never reach the navigation marker.
+    const footer = document.querySelector('.site-footer');
+    const endObserver = new IntersectionObserver(([entry]) => setAtEnd(entry.isIntersecting));
+    if (footer) endObserver.observe(footer);
+    let observer: IntersectionObserver;
+    function observeSections() {
+      observer?.disconnect();
+      const marker = Math.round(window.innerHeight * 0.32);
+      observer = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) setCurrentSection('#' + entry.target.id);
+        }
+      }, { rootMargin: `-${marker}px 0px -${window.innerHeight - marker - 1}px 0px` });
+      sections.forEach(section => observer.observe(section));
+    }
+    observeSections();
+    window.addEventListener('resize', observeSections);
+    return () => {
+      observer.disconnect();
+      endObserver.disconnect();
+      window.removeEventListener('resize', observeSections);
+    };
+  }, []);
 
   useEffect(() => {
     if (!window.matchMedia) return;
@@ -32,7 +63,7 @@ function Navigation({ mode, modeChange }: { mode: 'dark' | 'light'; modeChange: 
         </a>
         <nav id="navigation" aria-label={t('nav.navigation')} className="site-navigation">
           <div className="desktop-nav-links">
-            {navItems.map(({ label, href }) => <a key={href} href={href}>{t(label)}</a>)}
+            {navItems.map(({ label, href }) => <a key={href} href={href} aria-current={active === href ? 'location' : undefined}>{t(label)}</a>)}
           </div>
           <div className="site-controls">
             <select aria-label={t('nav.language')} value={locale} onChange={(event) => setLocale(event.target.value as typeof locale)}>
@@ -83,7 +114,7 @@ function Navigation({ mode, modeChange }: { mode: 'dark' | 'light'; modeChange: 
             </button>
           </div>
           {navItems.map(({ label, href }) => (
-            <a key={href} href={href} onClick={() => menu.current?.close()}>{t(label)}</a>
+            <a key={href} href={href} aria-current={active === href ? 'location' : undefined} onClick={() => menu.current?.close()}>{t(label)}</a>
           ))}
         </nav>
       </dialog>

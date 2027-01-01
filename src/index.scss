@@ -39,6 +39,7 @@ body {
 .main-container {
   color: var(--ink);
   background: var(--page);
+  --ease-out: cubic-bezier(0.2, 0.65, 0.3, 1);
 }
 
 .main-container {
@@ -80,14 +81,27 @@ body {
 #history,
 #projects,
 #expertise,
+#faq,
 #contact {
   scroll-margin-top: var(--nav-height);
 }
 
 .site-section {
+  position: relative;
   padding-block: var(--section-space);
-  border-top: 1px solid var(--line);
+  border-top: 1px solid transparent;
 }
+
+.site-section::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 1px;
+  background: var(--line);
+  transform-origin: left;
+}
+
+[dir="rtl"] .site-section::before { transform-origin: right; }
 
 .main-container .section-title {
   margin-bottom: clamp(1.75rem, 4vw, 3rem);
@@ -162,6 +176,8 @@ body {
   padding-block: 0.7rem;
 }
 
+.desktop-nav-links a[aria-current],
+.site-drawer nav a[aria-current],
 .desktop-nav-links a:hover,
 .site-drawer nav a:hover {
   color: var(--accent);
@@ -289,6 +305,54 @@ body {
   border-top: 1px solid var(--line);
 }
 
+.faq-item, .technical-details {
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    cursor: pointer;
+    min-height: 44px;
+    font-weight: 600;
+    list-style: none;
+
+    &::-webkit-details-marker { display: none; }
+    &::after { content: "+" / ""; color: var(--accent); font-size: 1.3rem; }
+    &:hover { color: var(--accent); }
+  }
+
+  &[open] summary::after { content: "−" / ""; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (interpolate-size: allow-keywords) {
+      interpolate-size: allow-keywords;
+
+      &::details-content {
+        height: 0;
+        overflow: clip;
+        opacity: 0;
+        transition: height 420ms var(--ease-out), opacity 400ms ease-out, content-visibility 420ms allow-discrete;
+      }
+
+      &[open]::details-content { height: auto; opacity: 1; }
+    }
+  }
+}
+
+.faq-item {
+  border-top: 1px solid var(--line);
+
+  summary { padding-block: 1rem; font-size: clamp(1rem, 2vw, 1.2rem); }
+  p { color: var(--muted); line-height: 1.65; max-width: 72ch; padding-block-end: 1.2rem; }
+}
+
+.technical-details summary {
+  width: fit-content;
+  margin-block-start: 0.5rem;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
 .portfolio-actions {
   display: flex;
   flex-wrap: wrap;
@@ -366,7 +430,64 @@ body {
   }
 }
 
+.desktop-nav-links a, .contact-details dd a, .footer-layout a, .contact-email {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -1px;
+    height: 1px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  &:is(:hover, :focus-visible, [aria-current])::after { transform: scaleX(1); }
+}
+
+[dir="rtl"] :is(.desktop-nav-links, .contact-details, .footer-layout, .contact-intro) a::after {
+  transform-origin: right;
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .site-section.is-revealed::before {
+    animation: draw-divider 650ms var(--ease-out);
+  }
+
+  @keyframes draw-divider {
+    from { transform: scaleX(0); }
+  }
+
+  .is-revealed:not(.site-section, .project-preview) {
+    animation: reveal 540ms var(--ease-out) var(--delay, 0ms) backwards;
+  }
+
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      translate: var(--reveal-x, 0px) var(--reveal-y, 14px);
+    }
+    to { opacity: 1; translate: 0 0; }
+  }
+
+  .timeline-entry:nth-child(2), .expertise-area:nth-child(2),
+  .contact-intro p:first-of-type, .contact-details dl > div:first-child { --delay: 80ms; }
+  .timeline-entry:nth-child(3), .expertise-area:nth-child(3),
+  .contact-intro p + p, .contact-details dl > div + div { --delay: 160ms; }
+  .contact-email, .contact-details h3 { --delay: 240ms; }
+  .contact-languages li:nth-child(1) { --delay: 320ms; }
+  .contact-languages li:nth-child(2) { --delay: 400ms; }
+  .contact-languages li:nth-child(3) { --delay: 480ms; }
+
+  .main-container a::after, .action-icon {
+    transition: transform 400ms var(--ease-out);
+  }
+
+  .action-icon { display: inline-block; }
+  a:is(:hover, :focus-visible) .action-icon { transform: translate(2px, -2px); }
+  .footer-layout a:is(:hover, :focus-visible) .action-icon { transform: translateY(-3px); }
+
   .site-drawer[open] {
     animation: drawer-enter 170ms ease-out;
   }
@@ -381,7 +502,11 @@ body {
 
   .main-container a,
   .main-container button {
-    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease, filter 160ms ease;
+    transition: color 400ms ease, background-color 400ms ease, border-color 400ms ease, filter 400ms ease, transform 400ms var(--ease-out);
+  }
+
+  @media (hover: hover) {
+    .portfolio-action:hover { transform: translateY(-2px); }
   }
 }
 

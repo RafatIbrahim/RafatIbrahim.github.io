@@ -1,16 +1,16 @@
 import React from 'react';
 
 export default function ProjectSymbol({ id }: { id: string }) {
-  if (id === 'smart-reorder' || id === 'shopware-production') {
+  if (id === 'smart-reorder') {
     return (
       <div className="project-symbol shopware-symbol" aria-hidden="true">
-        {id === 'smart-reorder' && <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round">
           <g className="reorder-arrows">
             <path d="M10 44A40 40 0 0 1 85 31m-1-15 2 16-16-2M90 56A40 40 0 0 1 15 69m1 15-2-16 16 2" />
           </g>
           <path d="m50 28 20 11v22L50 72 30 61V39z" fill="currentColor" fillOpacity=".08" />
           <path d="m30 39 20 11 20-11M50 50v22M40 34l20 11" strokeWidth="3" />
-        </svg>}
+        </svg>
         <img className="shopware-white" src="/projects/shopware/shopware_full-logo_horizontal_white.svg" width="552" height="119" alt="" />
         <img className="shopware-blue" src="/projects/shopware/Shopware_full-logo_horizontal_Blue.svg" width="552" height="119" alt="" />
       </div>

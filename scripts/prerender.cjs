@@ -41,7 +41,7 @@ try {
 
   process.env.PUBLIC_URL = publicUrlOrPath.slice(0, -1);
   const App = require(path.join(compiled, 'App.js')).default;
-  const { localePaths, siteUrl, translations } = require(path.join(compiled, 'i18n/TranslationProvider.js'));
+  const { localePaths, siteUrl, translations, profileSchema } = require(path.join(compiled, 'i18n/TranslationProvider.js'));
   const locales = Object.keys(localePaths);
   const image = siteUrl + '/social-preview.jpg';
   const alternates = [...locales, 'x-default'].map((locale) => {
@@ -50,7 +50,7 @@ try {
   });
 
   for (const locale of locales) {
-    const { meta, main } = translations[locale];
+    const { meta } = translations[locale];
     const url = siteUrl + localePaths[locale];
     const properties = {
       'og:type': 'profile',
@@ -60,7 +60,7 @@ try {
       'og:image': image,
       'og:image:width': '1200',
       'og:image:height': '630',
-      'og:image:alt': 'Rafat Ibrahim · Shopware 6 & E-Commerce',
+      'og:image:alt': meta.imageAlt,
     };
     const named = {
       description: meta.description,
@@ -70,21 +70,7 @@ try {
       'twitter:image': image,
       'twitter:image:alt': properties['og:image:alt'],
     };
-    const schema = {
-      '@context': 'https://schema.org',
-      '@type': 'ProfilePage',
-      url,
-      inLanguage: locale,
-      mainEntity: {
-        '@type': 'Person',
-        '@id': siteUrl + '/#rafat-ibrahim',
-        name: translations.en.main.name,
-        jobTitle: main.role,
-        url: siteUrl + '/',
-        sameAs: ['https://github.com/RafatIbrahim'],
-        knowsAbout: ['Shopware 6', 'PHP', 'Symfony', 'E-commerce', 'Full-stack development'],
-      },
-    };
+    const schema = profileSchema(locale);
     const metadata = [
       `<title>${escape(meta.title)}</title>`,
       `<link rel="canonical" href="${url}" />`,

@@ -21,6 +21,16 @@ function Main() {
           </a>
           <a className="portfolio-action text-action" href="#contact">{t('main.getInTouch')}</a>
         </div>
+        <div className="hero-portrait">
+          <img
+            src="/portrait-540.webp"
+            srcSet="/portrait-360.webp 360w, /portrait-540.webp 540w, /portrait-840.webp 840w, /portrait-1200.webp 1200w"
+            sizes="(max-width: 700px) min(51vw, 220px), min(33vw, 420px)"
+            width="540"
+            height="720"
+            alt={t('main.portraitAlt')}
+          />
+        </div>
       </div>
     </header>
   );

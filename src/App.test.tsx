@@ -6,9 +6,12 @@ import { localeFromPath, translations } from './i18n/TranslationProvider';
 test.each(['en', 'de', 'ar'] as const)('keeps professional case studies confidential in %s', locale => {
   const { container } = render(<App initialLocale={locale} />);
   const projects = translations[locale].projects;
+  expect(container.querySelectorAll('#faq summary')).toHaveLength(6);
+  expect(container.querySelectorAll('.role-responsibilities li')).toHaveLength(4);
+  expect(container.querySelectorAll('footer a[hreflang]')).toHaveLength(3);
   const group = container.querySelector('.project-group')!;
   expect(Array.from(container.querySelectorAll('#projects article'), article => article.id)).toEqual([
-    'smart-reorder', 'shopware-production', 'product-data-validation', 'accounting-solutions', 'airbnb-management',
+    'accounting-solutions', 'airbnb-management', 'smart-reorder', 'product-data-validation',
   ]);
   for (const id of ['smart-reorder', 'product-data-validation']) {
     const articles = group.querySelectorAll('#' + id);
@@ -40,6 +43,9 @@ test.each(['en', 'de', 'ar'] as const)('shows only paired rental screenshots wit
 });
 
 test('shows the portfolio navigation and localizes the service actions', () => {
+  const profile = document.createElement('script');
+  profile.type = 'application/ld+json';
+  document.head.appendChild(profile);
   render(<App />);
 
   const navigation = within(document.getElementById('navigation') as HTMLElement);
@@ -50,8 +56,13 @@ test('shows the portfolio navigation and localizes the service actions', () => {
   expect(navigation.getByRole('combobox')).toHaveValue('de');
   fireEvent.change(navigation.getByRole('combobox'), { target: { value: 'en' } });
   expect(window.location.pathname).toBe('/en/');
+  expect(JSON.parse(profile.textContent!)).toMatchObject({
+    inLanguage: 'en',
+    url: 'https://rafatibrahim.github.io/en/',
+    mainEntity: { jobTitle: translations.en.main.role },
+  });
   expect(navigation.getAllByRole('link').map((link) => link.textContent)).toEqual([
-    'Experience', 'Projects', 'Expertise', 'Contact',
+    'Projects', 'Expertise', 'Experience', 'FAQ', 'Contact',
   ]);
   expect(screen.getByText('Full-Stack Software Developer', { selector: '.hero-role' })).toBeVisible();
   expect(screen.getByRole('link', { name: 'View Projects' })).toHaveAttribute('href', '#projects');
@@ -65,8 +76,10 @@ test('shows the portfolio navigation and localizes the service actions', () => {
 
   fireEvent.change(navigation.getByRole('combobox'), { target: { value: 'de' } });
   expect(window.location.pathname).toBe('/');
+  expect(JSON.parse(profile.textContent!).inLanguage).toBe('de');
+  profile.remove();
   expect(navigation.getAllByRole('link').map((link) => link.textContent)).toEqual([
-    'Berufserfahrung', 'Projekte', 'Fachgebiete', 'Kontakt',
+    'Projekte', 'Fachgebiete', 'Berufserfahrung', 'FAQ', 'Kontakt',
   ]);
   expect(screen.getByRole('link', { name: 'Projekte ansehen' })).toHaveAttribute('href', '#projects');
   expect(hero.getByRole('link', { name: 'Kontakt aufnehmen' })).toHaveAttribute('href', '#contact');

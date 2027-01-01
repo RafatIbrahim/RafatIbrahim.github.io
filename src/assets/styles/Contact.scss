@@ -86,6 +86,14 @@
 }
 
 @media (max-width: 760px) {
+  .contact-email, .contact-details dd a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .contact-details dl div { align-items: center; }
+
   .contact-layout {
     grid-template-columns: 1fr;
   }
